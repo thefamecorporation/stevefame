@@ -131,7 +131,9 @@ footer p{margin:10px 0}
 .qq-album li .m{color:#ccc;font-size:.88rem}
 .qq-album li a{color:#ff2e2e;font-weight:bold;text-decoration:none;margin-left:auto;white-space:nowrap}
 .qq-album li a:hover{text-decoration:underline}
+.qq-album li .dl-soon{color:#888;font-size:.9rem;margin-left:auto;white-space:nowrap}
 #qq-count{color:#ccc;font-size:.92rem}
+#dl-count{color:#ccc;font-size:.92rem}
 </style>
 </head>
 <body>
@@ -148,6 +150,7 @@ footer p{margin:10px 0}
 <button data-section="discographie" onclick="showSection('discographie')" data-fr="Discographie" data-en="Discography">Discographie</button>
 <button data-section="all-songs" onclick="showSection('all-songs')" data-fr="Toutes les chansons" data-en="All Songs">Toutes les chansons</button>
 <button data-section="qq-music" onclick="showSection('qq-music')" data-fr="QQ Music" data-en="QQ Music">QQ Music</button>
+<button data-section="telechargement" onclick="showSection('telechargement')" data-fr="Téléchargement" data-en="Download">Téléchargement</button>
 <button data-section="instrumentaux" onclick="showSection('instrumentaux')" data-fr="Instrumentaux" data-en="Instrumentals">Instrumentaux</button>
 <button data-section="stronger" onclick="showSection('stronger')" data-fr="Stronger" data-en="Stronger">Stronger</button>
 <button data-section="videos" onclick="showSection('videos')" data-fr="Vidéos" data-en="Videos">Vidéos</button>
@@ -491,6 +494,21 @@ footer p{margin:10px 0}
 </div>
 </section>
 
+<section id="telechargement" class="page-section">
+<h2 class="sec" data-fr="Téléchargement" data-en="Download">Téléchargement</h2>
+<div class="card">
+<p data-fr="Les chansons de Steve Fame en version remasterisée, à télécharger en MP3, par album — les mêmes 101 albums et 504 chansons que la section QQ Music. Les MP3 remasterisés arrivent au fur et à mesure : seuls les titres avec un bouton « Télécharger » actif sont téléchargeables pour l'instant, les autres affichent « Bientôt disponible »." data-en="Steve Fame's songs in remastered version, downloadable as MP3, by album — the same 101 albums and 504 songs as the QQ Music section. Remastered MP3s are arriving gradually: only titles with an active “Download” button can be downloaded for now, the others show “Soon available”.">Les chansons de Steve Fame en version remasterisée, à télécharger en MP3, par album — les mêmes 101 albums et 504 chansons que la section QQ Music. Les MP3 remasterisés arrivent au fur et à mesure : seuls les titres avec un bouton « Télécharger » actif sont téléchargeables pour l'instant, les autres affichent « Bientôt disponible ».</p>
+<p><span id="dl-count">0 MP3 remasterisé disponible · 504 chansons · 101 albums</span></p>
+<p style="font-size:.9rem;color:#ccc"><span data-fr="Format : MP3 remasterisé, un fichier par chanson. Aucun bouton ne promet un téléchargement qui n'existe pas encore." data-en="Format: remastered MP3, one file per song. No button promises a download that does not exist yet.">Format : MP3 remasterisé, un fichier par chanson. Aucun bouton ne promet un téléchargement qui n'existe pas encore.</span></p>
+<div class="qq-controls">
+<input id="dl-search" type="search" placeholder="Rechercher un titre ou un album / Search a title or album" aria-label="Rechercher / Search">
+<select id="dl-album-filter" aria-label="Filtrer par album / Filter by album"></select>
+</div>
+<p id="dl-result"></p>
+<div id="dl-albums"></div>
+</div>
+</section>
+
 <section id="instrumentaux" class="page-section">
 <h2 class="sec" data-fr="Instrumentaux" data-en="Instrumentals">Instrumentaux</h2>
 <div class="card">
@@ -797,6 +815,102 @@ document.getElementById('qq-search').addEventListener('input',applyFilter);
 sel.addEventListener('change',applyFilter);
 build();
 if(typeof setLang==='function'){var _qqSetLang=setLang;setLang=function(l){_qqSetLang(l);refreshQQTexts();};}
+})();
+</script>
+
+<script>
+(function(){
+/* Téléchargement MP3 remasterisés — réutilise QQ_ALBUMS (101 albums, 504 chansons).
+   BASE des fichiers : pour l'instant les MP3 sont servis depuis le dépôt
+   (assets/mp3/<mid>.mp3). Quand R2 sera activé (bucket fame-downloads),
+   remplacer MP3_BASE par l'URL publique R2, ex. 'https://fame-downloads.<id>.r2.dev/'
+   — les noms de fichiers restent <mid>.mp3, rien d'autre ne change.
+   (Pour un téléchargement direct depuis R2, servir les fichiers avec
+   Content-Disposition: attachment.)
+   Le manifeste assets/mp3/manifest.json liste les mids disponibles :
+   {"files": ["<mid>", ...]}. Un bouton n'est actif que si le mid de la
+   chanson est dans le manifeste ; sinon il affiche « Bientôt disponible ».
+   Quand les MP3 arrivent, il suffit d'ajouter leurs mids au manifeste. */
+var MP3_BASE='assets/mp3/';
+var MANIFEST_URL='assets/mp3/manifest.json';
+var available={}; /* mid -> true, rempli depuis le manifeste */
+function isEn(){return document.documentElement.lang==='en';}
+function fmt(s){s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2);}
+function countText(n,yr){var w=isEn()?(n>1?'songs':'song'):(n>1?'chansons':'chanson');return '— '+n+' '+w+(yr?' · '+yr:'');}
+function soonText(){return isEn()?'Soon available':'Bientôt disponible';}
+function dlText(){return isEn()?'⬇ Download MP3 (remastered)':'⬇ Télécharger (MP3 remasterisé)';}
+function availCountText(){
+  var n=Object.keys(available).length;
+  if(isEn())return n+' remastered MP3'+(n>1?'s':'')+' available · 504 songs · 101 albums';
+  return n+' MP3 remasterisé'+(n>1?'s':'')+' disponible'+(n>1?'s':'')+' · 504 chansons · 101 albums';
+}
+var box=document.getElementById('dl-albums');if(!box)return;
+var sel=document.getElementById('dl-album-filter');
+var opt=document.createElement('option');opt.value='';opt.textContent='Tous les albums / All albums';sel.appendChild(opt);
+QQ_ALBUMS.forEach(function(al,i){var o=document.createElement('option');o.value=String(i);o.textContent=al[0]+' ('+al[2].length+')';sel.appendChild(o);});
+function build(){
+  box.innerHTML='';
+  QQ_ALBUMS.forEach(function(al,i){
+    var det=document.createElement('details');det.className='qq-album';det.dataset.album=i;
+    var sum=document.createElement('summary');
+    var yr=al[1]?al[1].slice(0,4):'';
+    sum.textContent=al[0]+' ';
+    var cnt=document.createElement('span');cnt.className='cnt';cnt.dataset.n=al[2].length;cnt.dataset.yr=yr;cnt.textContent=countText(al[2].length,yr);
+    sum.appendChild(cnt);det.appendChild(sum);
+    var ol=document.createElement('ol');
+    al[2].forEach(function(s){
+      var li=document.createElement('li');
+      var t=document.createElement('span');t.className='t';t.textContent=s[1];li.appendChild(t);
+      var m=document.createElement('span');m.className='m';m.textContent=fmt(s[2])+(s[3]?' · '+s[3]:'');li.appendChild(m);
+      if(available[s[0]]){
+        var a=document.createElement('a');a.href=MP3_BASE+s[0]+'.mp3';a.setAttribute('download','');a.dataset.dl='1';a.dataset.mid=s[0];a.textContent=dlText();li.appendChild(a);
+      }else{
+        var sp=document.createElement('span');sp.className='dl-soon';sp.dataset.dl='1';sp.dataset.mid=s[0];sp.textContent=soonText();li.appendChild(sp);
+      }
+      ol.appendChild(li);
+    });
+    det.appendChild(ol);box.appendChild(det);
+  });
+}
+function applyFilter(){
+  var q=(document.getElementById('dl-search').value||'').toLowerCase();
+  var only=sel.value;var shown=0;var albumsShown=0;
+  Array.prototype.forEach.call(box.children,function(det){
+    var i=det.dataset.album;var al=QQ_ALBUMS[+i];
+    var visible=true;
+    if(only!==''&&String(i)!==only)visible=false;
+    var rows=det.querySelectorAll('li');var anyRow=false;
+    rows.forEach(function(li){
+      var hit=!q||li.textContent.toLowerCase().indexOf(q)!==-1;
+      li.style.display=hit?'':'none';if(hit){anyRow=true;shown++;}
+    });
+    if(only!==''||q){det.open=visible&&(q?anyRow:true);}
+    det.style.display=(visible&&(q?anyRow:true))?'':'none';
+    if(det.style.display!=='none')albumsShown++;
+  });
+  var res=document.getElementById('dl-result');
+  if(q||only!==''){
+    var sw=isEn()?(shown>1?'songs':'song'):(shown>1?'chansons':'chanson');
+    var aw=isEn()?(albumsShown>1?'albums':'album'):(albumsShown>1?'albums':'album');
+    res.textContent=shown+' '+sw+' · '+albumsShown+' '+aw;
+  }
+  else{res.textContent='';}
+}
+function refreshDLTexts(){
+  box.querySelectorAll('.qq-album .cnt').forEach(function(c){c.textContent=countText(+c.dataset.n,c.dataset.yr);});
+  box.querySelectorAll('[data-dl]').forEach(function(e){e.textContent=available[e.dataset.mid]?dlText():soonText();});
+  var c=document.getElementById('dl-count');if(c)c.textContent=availCountText();
+  applyFilter();
+}
+document.getElementById('dl-search').addEventListener('input',applyFilter);
+sel.addEventListener('change',applyFilter);
+function loadManifest(){
+  return fetch(MANIFEST_URL).then(function(r){if(!r.ok)throw new Error('no manifest');return r.json();}).then(function(d){
+    (d.files||[]).forEach(function(mid){available[mid]=true;});
+  }).catch(function(){/* manifeste absent : aucun MP3 disponible pour l'instant */});
+}
+loadManifest().then(function(){build();refreshDLTexts();});
+if(typeof setLang==='function'){var _dlSetLang=setLang;setLang=function(l){_dlSetLang(l);refreshDLTexts();};}
 })();
 </script>
 
