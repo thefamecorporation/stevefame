@@ -34,8 +34,10 @@
    .chargerTitreParMid(mid) et .jouerTitreParIndexPlaylist(index)
    affichent la section lecteur AVANT de lancer la lecture (le chaînage
    showSection met en pause : l'ordre inverse couperait la lecture).
-   Entrée par URL : ?titre=<mid>, ?mid=<mid> ou #lecteur-<mid> ;
-   autoplay tentée, titre chargé en pause si le navigateur la bloque.
+   Entrée par URL : ?titre=<titre ou mid>, ?mid=<mid> ou #lecteur-<mid>
+   (le ?titre= accepte le NOM du titre — insensible à la casse, aux
+   accents et aux espaces — ou un mid) ; autoplay tentée, titre chargé
+   en pause si le navigateur la bloque.
    Voir le contrat : fame-qa/lecteur-45-tours/contrat-appel-par-titre.md
 
    Lecture aléatoire automatique (exigence Steve 2026-12-03 18:42) :
@@ -47,7 +49,12 @@
    mélangé du cycle. Un titre choisi explicitement (clic, Écouter,
    jouerTitre) est retiré du reste du cycle s'il y était. Le compteur
    affiche la position dans le cycle (Titre X / N) et #lecteur-mode
-   le mode « Lecture aléatoire automatique ».
+   le mode « Lecture aléatoire automatique ». #lecteur-etat affiche
+   « En lecture » pendant la lecture, « En pause » sinon.
+   Titres jumeaux (même chanson sur deux albums, même mid / même
+   mp3_url) : la file garde les deux entrées (compteur = 279 titres),
+   mais quand l'une joue, l'autre est retirée du reste du cycle —
+   la même chanson ne s'entend jamais deux fois dans un cycle.
    ========================================================================== */
 (function () {
 
@@ -65,9 +72,10 @@
   var playlistComplete = []; /* playlist complète (jouables + non jouables),
                                 indexée comme playlist.json, pour la
                                 résolution par mid / par index playlist */
-  var midEnAttente = null;   /* mid demandé avant le chargement de la
-                                playlist (entrée par URL ou appel précoce) :
-                                traité dans appliquerPlaylist dès que les
+  var midEnAttente = null;   /* demande mise en file avant le chargement
+                                de la playlist (entrée par URL ou appel
+                                précoce) : valeur brute (mid ou titre),
+                                traitée dans appliquerPlaylist dès que les
                                 données arrivent */
   var resteCycle = [];      /* file indices (positions dans « file ») pas
                                 encore joués dans le cycle en cours, dans
@@ -89,7 +97,8 @@
   var btnPrev = null, btnPlay = null, btnNext = null;
   var imgPochette = null, elTitre = null, elAlbum = null;
   var barre = null, barreRemplissage = null, elTemps = null;
-  var inputVolume = null, liste = null, elCompte = null, elMode = null;
+  var inputVolume = null, liste = null, elCompte = null, elMode = null,
+    elEtat = null;
 
   /* --- Petits outils ------------------------------------------------------ */
   function estEn() {
@@ -119,10 +128,15 @@
 
   /* --- Construction de la file ------------------------------------------- */
   /* Ne garde que les titres jouables avec une vraie URL Worker, dans
-     l'ordre de la playlist, sans doublon de mid (premier gardé). */
+     l'ordre de la playlist. UNE entrée par titre de la discographie :
+     un même mid présent sur deux albums (même chanson, même mp3_url)
+     garde ses deux entrées — le compteur compte 279 titres. La
+     non-répétition est assurée autrement : quand l'une des deux
+     entrées joue, l'autre est retirée du reste du cycle
+     (retirerJumeauxDuReste), donc la même chanson ne s'entend
+     jamais deux fois dans un cycle. */
   function construireFile(donnees) {
     var titres = (donnees && donnees.titres) || [];
-    var vus = {};
     var resultat = [];
     var i, t;
     totalPlaylist = titres.length;
@@ -130,8 +144,6 @@
       t = titres[i];
       if (!t || t.jouable !== true) continue;
       if (!estUrlWorkerMp3(t.mp3_url)) continue;
-      if (t.mid && vus[t.mid]) continue;
-      if (t.mid) vus[t.mid] = true;
       /* On garde l'index d'origine : la liste HTML utilise data-index
          sur la playlist complète, pas sur la file. */
       t._indexPlaylist = i;
@@ -158,6 +170,58 @@
       if (playlistComplete[i] && playlistComplete[i].mid === mid) return i;
     }
     return -1;
+  }
+
+  /* Normalisation d'un nom de titre pour la recherche par titre :
+     insensible à la casse, aux accents et aux espaces superflus. */
+  function normaliserTitre(s) {
+    var n = String(s || '');
+    if (n.normalize) n = n.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    return n.toLowerCase().replace(/\s+/g, ' ').replace(/^ | $/g, '');
+  }
+
+  /* Index dans la file du premier titre jouable dont le nom correspond
+     (après normalisation) ; -1 si absent. */
+  function titreParTitre(nom) {
+    var cible = normaliserTitre(nom);
+    var i;
+    if (!cible) return -1;
+    for (i = 0; i < file.length; i++) {
+      if (normaliserTitre(file[i].titre) === cible) return i;
+    }
+    return -1;
+  }
+
+  /* Index dans la playlist complète du premier titre dont le nom
+     correspond (après normalisation) ; -1 si absent. */
+  function indexPlaylistParTitre(nom) {
+    var cible = normaliserTitre(nom);
+    var i;
+    if (!cible) return -1;
+    for (i = 0; i < playlistComplete.length; i++) {
+      var t = playlistComplete[i];
+      if (t && normaliserTitre(t.titre) === cible) return i;
+    }
+    return -1;
+  }
+
+  /* La valeur (mid ou titre) correspond-elle à un titre connu de la
+     playlist, jouable ou non ? (Pour l'entrée par URL mise en file.) */
+  function demandeConnue(valeur) {
+    if (typeof valeur !== 'string' || !valeur) return false;
+    return titreParMid(valeur) !== -1 || titreParTitre(valeur) !== -1 ||
+      indexPlaylistParMid(valeur) !== -1 ||
+      indexPlaylistParTitre(valeur) !== -1;
+  }
+
+  /* Titre présent mais non jouable : section lecteur + ligne surlignée
+     + message neutre, sans lancer de lecture. */
+  function signalerNonJouable(indexPlaylist) {
+    afficherSectionLecteur();
+    surlignerLigneParIndexPlaylist(indexPlaylist);
+    afficherMessageTemporaire(texte(
+      'Ce titre n’est pas encore disponible en écoute gratuite dans le lecteur — utilisez son lien « Écouter » externe.',
+      'This track is not yet available for free listening in the player — use its external “Listen” link.'));
   }
 
   /* 'jouable' | 'non-jouable' | 'inconnu' | 'en-attente' (playlist pas
@@ -223,13 +287,23 @@
     }
   }
 
-  /* Ligne de mode (#lecteur-mode, ajoutée au HTML ; #lecteur-etat reste
-     l'indicateur « En pause » / « Lecture », on ne le touche pas). */
+  /* Ligne de mode (#lecteur-mode, ajoutée au HTML). */
   function afficherMode() {
     if (!elMode) return;
     elMode.textContent = texte(
       'Lecture aléatoire automatique',
       'Automatic shuffle play');
+  }
+
+  /* Libellé d'état (#lecteur-etat) : « En lecture » pendant la
+     lecture, « En pause » seulement quand le lecteur est réellement
+     en pause. Appelé à chaque changement d'état de lecture, jamais
+     depuis le texte statique du HTML. */
+  function mettreAJourEtat(enLecture) {
+    if (!elEtat) return;
+    elEtat.textContent = enLecture ?
+      texte('En lecture', 'Playing') :
+      texte('En pause', 'Paused');
   }
 
   function rafraichirCompteur() {
@@ -284,6 +358,7 @@
         texte('Pause', 'Pause') : texte('Lecture', 'Play'));
     }
     if (vinyle) vinyle.classList.toggle('playing', !!enLecture);
+    mettreAJourEtat(enLecture);
   }
 
   /* Surligne la ligne en cours dans la liste (classe + aria-current). */
@@ -348,11 +423,62 @@
       afficherSectionLecteur();
       return choisirTitre(titreParMid(mid));
     }
-    afficherSectionLecteur();
-    surlignerLigneParIndexPlaylist(indexPlaylistParMid(mid));
-    afficherMessageTemporaire(texte(
-      'Ce titre n’est pas encore disponible en écoute gratuite dans le lecteur — utilisez son lien « Écouter » externe.',
-      'This track is not yet available for free listening in the player — use its external “Listen” link.'));
+    signalerNonJouable(indexPlaylistParMid(mid));
+    return false;
+  }
+
+  /* Même contrat que chargerTitreParMid, mais par NOM de titre
+     (insensible à la casse, aux accents et aux espaces). Pour les
+     boutons et liens qui n'ont que le nom, pas le mid. */
+  function chargerTitreParTitre(nom) {
+    if (typeof nom !== 'string' || !nom) return false;
+    if (!playlistComplete.length && !file.length) {
+      midEnAttente = nom;
+      return false;
+    }
+    var f = titreParTitre(nom);
+    if (f !== -1) {
+      afficherSectionLecteur();
+      return choisirTitre(f);
+    }
+    var p = indexPlaylistParTitre(nom);
+    if (p !== -1) {
+      signalerNonJouable(p);
+      return false;
+    }
+    return false;
+  }
+
+  /* Entrée par URL (?titre=, ?mid=, #lecteur-) : la valeur est lue
+     d'abord comme un mid, puis comme un nom de titre. Même contrat
+     que chargerTitreParMid (jouable → lecture ; non jouable →
+     section + surlignage + message ; inconnu → rien). */
+  function chargerTitreDemande(valeur) {
+    if (typeof valeur !== 'string' || !valeur) return false;
+    if (!playlistComplete.length && !file.length) {
+      midEnAttente = valeur;
+      return false;
+    }
+    var f = titreParMid(valeur);
+    if (f !== -1) {
+      afficherSectionLecteur();
+      return choisirTitre(f);
+    }
+    f = titreParTitre(valeur);
+    if (f !== -1) {
+      afficherSectionLecteur();
+      return choisirTitre(f);
+    }
+    var p = indexPlaylistParMid(valeur);
+    if (p !== -1) {
+      signalerNonJouable(p);
+      return false;
+    }
+    p = indexPlaylistParTitre(valeur);
+    if (p !== -1) {
+      signalerNonJouable(p);
+      return false;
+    }
     return false;
   }
 
@@ -373,11 +499,7 @@
         return choisirTitre(i);
       }
     }
-    afficherSectionLecteur();
-    surlignerLigneParIndexPlaylist(index);
-    afficherMessageTemporaire(texte(
-      'Ce titre n’est pas encore disponible en écoute gratuite dans le lecteur — utilisez son lien « Écouter » externe.',
-      'This track is not yet available for free listening in the player — use its external “Listen” link.'));
+    signalerNonJouable(index);
     return false;
   }
 
@@ -409,12 +531,28 @@
     historiqueCycle = [];
   }
 
+  /* Retire du reste du cycle les autres entrées du même titre (même
+     mp3_url — même chanson sur deux albums) : la même chanson ne
+     s'entend jamais deux fois dans un cycle, même si la discographie
+     la liste deux fois. */
+  function retirerJumeauxDuReste(indexFile) {
+    var t = file[indexFile];
+    var i;
+    if (!t || !t.mp3_url) return;
+    for (i = resteCycle.length - 1; i >= 0; i--) {
+      if (resteCycle[i] === indexFile) continue;
+      var autre = file[resteCycle[i]];
+      if (autre && autre.mp3_url === t.mp3_url) resteCycle.splice(i, 1);
+    }
+  }
+
   /* Démarre un titre dans le cadre du cycle (avance normale ou choix
      explicite déjà retiré du reste) : historique + dernier joué, puis
      chargement / lecture. */
   function jouerTitreCycle(indexFile, lancer) {
     dernierJoue = indexFile;
     historiqueCycle.push(indexFile);
+    retirerJumeauxDuReste(indexFile);
     return chargerTitre(indexFile, lancer);
   }
 
@@ -692,6 +830,9 @@
         _setLang(l);
         rafraichirCompteur();
         afficherTemps();
+        /* _setLang remet le libellé d'état sur son texte statique :
+           on réapplique l'état réel (lecture ou pause). */
+        mettreAJourBoutonLecture(!!(audio && !audio.paused));
       };
     }
   }
@@ -761,14 +902,13 @@
     /* Titre demandé avant le chargement de la playlist (entrée par URL
        ou appel précoce) : on le traite maintenant ; inconnu = on
        l'ignore et on continue le chargement normal (premier titre
-       du cycle pré-chargé). */
+       du cycle pré-chargé). Non jouable = section + message déjà
+       affichés, sans pré-chargement. */
     if (midEnAttente) {
-      var midDemande = midEnAttente;
+      var demande = midEnAttente;
       midEnAttente = null;
-      if (statutParMid(midDemande) !== 'inconnu') {
-        chargerTitreParMid(midDemande);
-        return;
-      }
+      if (chargerTitreDemande(demande)) return;
+      if (demandeConnue(demande)) return;
     }
     /* Pré-chargement du premier titre du cycle (métadonnées seulement,
        sans lecture) pour afficher sa durée totale dès l'arrivée. */
@@ -776,16 +916,17 @@
   }
 
   /* --- Entrée par URL ------------------------------------------------------ */
-  /* ?titre=<mid>, ?mid=<mid> ou #lecteur-<mid> (lien depuis une autre
-     page, ex. portail R3R). La playlist se charge en asynchrone : si
-     elle n'est pas encore là, chargerTitreParMid met le mid en file
-     (midEnAttente) et appliquerPlaylist le traite à l'arrivée.
+  /* ?titre=<titre ou mid>, ?mid=<mid> ou #lecteur-<mid> (lien depuis
+     une autre page, ex. portail R3R). La valeur est lue d'abord comme
+     un mid, puis comme un nom de titre. La playlist se charge en
+     asynchrone : si elle n'est pas encore là, la demande est mise en
+     file (midEnAttente) et appliquerPlaylist la traite à l'arrivée.
      Autoplay : on tente la lecture ; si le navigateur la bloque (pas
      de geste utilisateur), le titre reste CHARGÉ et en pause (vinyle
      prêt, l'utilisateur appuie sur lecture) — jamais un autre titre
      à la place, jamais de plantage (lancerLecture avale déjà le
      refus de play()). */
-  function midDepuisUrl() {
+  function valeurDepuisUrl() {
     var q = null;
     try {
       if (typeof URLSearchParams === 'function') {
@@ -808,9 +949,9 @@
   }
 
   function traiterEntreeUrl() {
-    var mid = midDepuisUrl();
-    if (!mid) return;
-    chargerTitreParMid(mid);
+    var valeur = valeurDepuisUrl();
+    if (!valeur) return;
+    chargerTitreDemande(valeur);
   }
 
   function initialiser() {
@@ -831,8 +972,11 @@
     liste = document.getElementById('lecteur-liste');
     elCompte = document.getElementById('lecteur-compte');
     elMode = document.getElementById('lecteur-mode');
+    elEtat = document.getElementById('lecteur-etat');
     if (!audio) return; /* sans <audio>, pas de lecteur possible */
     brancherEvenements();
+    /* État initial explicite : bouton ▶, vinyle immobile, « En pause ». */
+    mettreAJourBoutonLecture(false);
     chargerPlaylist();
     traiterEntreeUrl();
   }
@@ -843,6 +987,7 @@
     appliquerPlaylist: appliquerPlaylist,
     jouerTitre: function (indexFile) { return choisirTitre(indexFile); },
     chargerTitreParMid: chargerTitreParMid,
+    chargerTitreParTitre: chargerTitreParTitre,
     jouerTitreParIndexPlaylist: jouerTitreParIndexPlaylist,
     basculerLecturePause: basculerLecturePause,
     titrePrecedent: titrePrecedent,
