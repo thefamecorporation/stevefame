@@ -1,5 +1,18 @@
 /* fame-pin.js — double vérification par PIN (2e facteur)
- * Module client partagé des 6 applications Fame Software + 4 portails (v1.0.0).
+ * Module client partagé des 6 applications Fame Software + 4 portails (v1.1.0).
+ *
+ * v1.1.0 (2026-12-03, demande Steve 23:18 EST) : boîte flottante de
+ * vérification des 2 PIN — la saisie des PIN 1 + PIN 2 se fait dans une
+ * modale centrée (position fixed, mobile) qui s'ouvre sur demande
+ * (bouton flottant, bouton de la section, ou automatiquement quand une
+ * action sensible exige les PIN via elevate()). La modale réutilise la
+ * logique de vérification existante (mêmes appels /api/pin/verify, mêmes
+ * sessions, mêmes verrouillages) : elle recopie ses 8 cases dans les
+ * groupes v1/v2 de la section puis appelle verifyPins() — aucune
+ * réécriture de la sécurité, aucun endpoint changé, aucun PIN affiché
+ * en clair. La section reste le point d'entrée et affiche les mêmes
+ * messages ; la modale les reflète (statut + compte à rebours de
+ * verrouillage).
  *
  * Modèle retenu (spécification Steve 2026-12-03 18:16 EST, implémentée
  * côté serveur en v1.3.19 — code local ~/workspace/fame-server/src/index.js,
@@ -123,7 +136,13 @@
       networkError: "Impossible de joindre le serveur. Vérifiez votre connexion et réessayez.",
       genericError: "Une erreur est survenue. Réessayez.",
       showToken: "Afficher le jeton",
-      hideToken: "Masquer le jeton"
+      hideToken: "Masquer le jeton",
+      modalTitle: "Vérifiez vos deux PIN",
+      modalNote: "Saisissez votre PIN 1 puis votre PIN 2 (4 chiffres chacun). Après 5 échecs, le compte est verrouillé 5 minutes.",
+      modalVerify: "Vérifier mes PIN",
+      modalClose: "Fermer",
+      openFloating: "Ouvrir la boîte de vérification",
+      floatingVerify: "Vérifier mes PIN"
     },
     en: {
       checking: "Checking whether two-factor PIN verification is available…",
@@ -161,7 +180,13 @@
       networkError: "Cannot reach the server. Check your connection and try again.",
       genericError: "An error occurred. Please try again.",
       showToken: "Show token",
-      hideToken: "Hide token"
+      hideToken: "Hide token",
+      modalTitle: "Verify your two PINs",
+      modalNote: "Enter your PIN 1 then your PIN 2 (4 digits each). After 5 failures, the account is locked for 5 minutes.",
+      modalVerify: "Verify my PINs",
+      modalClose: "Close",
+      openFloating: "Open the verification box",
+      floatingVerify: "Verify my PINs"
     }
   };
   function lang() {
@@ -294,16 +319,44 @@
   var elevateResolver = null;
   var countdownTimer = null;
 
+  /* ---------- boîte flottante (v1.1.0) ---------- */
+  var modalEls = null;      // {overlay, dialog, status, verifyBtn, closeBtn, trigger}
+  var modalOpen = false;
+  var modalFromElevate = false;
+  var modalVerifying = false;
+
+  function setModalStatus(msg, isError) {
+    if (modalEls && modalEls.status) {
+      modalEls.status.textContent = msg || "";
+      modalEls.status.className = "fame-pin-status" + (isError ? " error" : "");
+    }
+  }
+
   function setStatus(msg, isError) {
     if (els.status) {
       els.status.textContent = msg || "";
       els.status.className = "fame-pin-status" + (isError ? " error" : "");
+    }
+    // La boîte flottante reflète exactement les messages de la section.
+    if (modalEls) setModalStatus(msg, isError);
+    if (modalOpen && msg === t("pinVerified")) {
+      // Vérification réussie (par la boîte ou par la section) : la
+      // boîte se referme, la session élevée est active.
+      modalVerifying = false;
+      closeModal(false);
+    } else if (modalOpen && modalVerifying && isError) {
+      // Échec de vérification : on vide les cases de la boîte et on
+      // remet le focus au début, comme la section le fait (v1).
+      modalVerifying = false;
+      clearGroup("mv1"); clearGroup("mv2");
+      focusFirstBox("mv1");
     }
   }
   function setBusy(busy) {
     [els.createAccountBtn, els.loginBtn, els.setBtn, els.verifyBtn, els.resetBtn, els.elevateBtn].forEach(function (b) {
       if (b) b.disabled = !!busy || enabled === false;
     });
+    if (modalEls && modalEls.verifyBtn) modalEls.verifyBtn.disabled = !!busy || enabled === false || !!lockedUntil;
   }
 
   /* ---------- groupes de 4 cases PIN ---------- */
@@ -427,11 +480,16 @@
     if (els.lockedPanel) els.lockedPanel.hidden = !lockedUntil;
     if (els.verifyPanel && lockedUntil) els.verifyPanel.hidden = true;
     if (els.createPanel && lockedUntil) els.createPanel.hidden = true;
+    // La boîte flottante reste affichable pendant le verrouillage :
+    // son bouton de vérification est désactivé et son statut affiche
+    // le même compte à rebours que la section.
+    if (modalEls && modalEls.verifyBtn) modalEls.verifyBtn.disabled = !!lockedUntil;
     startCountdown();
   }
   function hideLock() {
     lockedUntil = null;
     if (els.lockedPanel) els.lockedPanel.hidden = true;
+    if (modalEls && modalEls.verifyBtn) modalEls.verifyBtn.disabled = false;
     stopCountdown();
   }
   function startCountdown() {
@@ -450,6 +508,12 @@
       var min = Math.floor(total / 60);
       var sec = total % 60;
       els.countdown.textContent = (min > 0 ? min + " min " : "") + sec + " s";
+      // Même compte à rebours dans la boîte flottante, quand elle est ouverte.
+      if (modalOpen) {
+        var until = "";
+        try { until = new Date(lockedUntil).toLocaleTimeString(lang() === "en" ? "en-CA" : "fr-CA", { hour: "2-digit", minute: "2-digit" }); } catch (e) { until = ""; }
+        setModalStatus(t("lockedUntil") + until + " — " + t("lockedRetryIn") + els.countdown.textContent + ".", true);
+      }
     };
     tick();
     countdownTimer = setInterval(tick, 1000);
@@ -476,6 +540,7 @@
     }
     refreshResetVisibility();
     setBusy(false);
+    refreshTrigger();
   }
   function refreshResetVisibility() {
     var admin = !!(externalAuth && externalAuth.adminToken);
@@ -564,6 +629,7 @@
   }
 
   function logout() {
+    if (modalOpen) closeModal(false);
     logoutLocal();
     pinSet = false;
     hideLock();
@@ -755,6 +821,9 @@
     if (els.verifyPanel) els.verifyPanel.hidden = false;
     if (els.verifyCancel) els.verifyCancel.hidden = false;
     focusFirstBox("v1");
+    // v1.1.0 : la boîte flottante s'ouvre d'elle-même quand une action
+    // sensible exige les PIN (la section reste visible en repli).
+    openModal(true);
     return new Promise(function (resolve) {
       elevateResolver = resolve;
     });
@@ -792,6 +861,159 @@
         setStatus(t("serverUnreachable"), true);
         refreshUI();
       });
+  }
+
+  /* ---------- boîte flottante de vérification des 2 PIN (v1.1.0) ---------- */
+  function modalBoxHTML(label, n) {
+    var boxes = "";
+    for (var i = 1; i <= 4; i++) {
+      boxes += '<input class="fame-pin-box" type="password" inputmode="numeric" autocomplete="off" autocorrect="off" maxlength="1" pattern="[0-9]*" aria-label="' + label + ", chiffre " + i + ' sur 4">';
+    }
+    return '<p class="fame-pin-group-label">' + label + '</p>' +
+      '<div class="fame-pin-group" role="group" aria-label="' + label + '" data-fame-pin-group="mv' + n + '">' + boxes + "</div>";
+  }
+
+  function applyModalLabels() {
+    if (!modalEls) return;
+    var title = document.getElementById("fame-pin-modal-title");
+    if (title) title.textContent = t("modalTitle");
+    var note = modalEls.dialog ? modalEls.dialog.querySelector(".fame-pin-note") : null;
+    if (note) note.textContent = t("modalNote");
+    if (modalEls.verifyBtn) modalEls.verifyBtn.textContent = t("modalVerify");
+    if (modalEls.closeBtn) modalEls.closeBtn.textContent = t("modalClose");
+    if (modalEls.trigger) modalEls.trigger.textContent = t("floatingVerify");
+    if (modalEls.sectionBtn) modalEls.sectionBtn.textContent = t("openFloating");
+  }
+
+  function refreshTrigger() {
+    if (!modalEls || !modalEls.trigger) return;
+    modalEls.trigger.hidden = modalOpen || !isLoggedIn() || !pinSet || enabled === false;
+  }
+
+  function buildModal() {
+    if (modalEls || !document.body) return;
+    // CSS de la boîte (couleurs explicites : fond blanc, texte noir —
+    // lisible sur les applis sombres comme claires, et sur mobile).
+    if (!document.getElementById("fame-pin-modal-style")) {
+      var style = document.createElement("style");
+      style.id = "fame-pin-modal-style";
+      style.textContent =
+        "#fame-pin-modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9990;display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}" +
+        "#fame-pin-modal-overlay[hidden]{display:none!important}" +
+        ".fame-pin-modal{background:#fff;color:#111;border-radius:16px;max-width:360px;width:100%;padding:20px;box-sizing:border-box;box-shadow:0 12px 40px rgba(0,0,0,.35);max-height:calc(100vh - 32px);overflow-y:auto}" +
+        ".fame-pin-modal h3{margin:0 0 6px;font-size:1.05rem}" +
+        ".fame-pin-modal .fame-pin-note{margin:0 0 12px}" +
+        ".fame-pin-modal .fame-pin-status{margin:10px 0 0}" +
+        ".fame-pin-modal .fame-pin-status.error{color:#b3261e}" +
+        ".fame-pin-modal-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}" +
+        "#fame-pin-modal-open{position:fixed;right:16px;bottom:16px;z-index:9980;padding:12px 18px;border-radius:999px;border:1px solid #111;background:#111;color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.3)}" +
+        "#fame-pin-modal-open[hidden]{display:none!important}";
+      document.head.appendChild(style);
+    }
+    var overlay = document.createElement("div");
+    overlay.id = "fame-pin-modal-overlay";
+    overlay.hidden = true;
+    overlay.innerHTML =
+      '<div class="fame-pin-modal" role="dialog" aria-modal="true" aria-labelledby="fame-pin-modal-title" data-fame-pin-panel="modal">' +
+      '<h3 id="fame-pin-modal-title">' + t("modalTitle") + "</h3>" +
+      '<p class="fame-pin-note">' + t("modalNote") + "</p>" +
+      modalBoxHTML("PIN 1", 1) +
+      modalBoxHTML("PIN 2", 2) +
+      '<p class="fame-pin-status" id="fame-pin-modal-status" aria-live="polite"></p>' +
+      '<div class="fame-pin-modal-actions">' +
+      '<button class="fame-pin-btn fame-pin-btn-primary" type="button" id="fame-pin-modal-verify-btn">' + t("modalVerify") + "</button>" +
+      '<button class="fame-pin-btn" type="button" id="fame-pin-modal-close-btn">' + t("modalClose") + "</button>" +
+      "</div></div>";
+    document.body.appendChild(overlay);
+    var trigger = document.createElement("button");
+    trigger.id = "fame-pin-modal-open";
+    trigger.type = "button";
+    trigger.hidden = true;
+    trigger.textContent = t("floatingVerify");
+    trigger.addEventListener("click", function () { openModal(false); });
+    document.body.appendChild(trigger);
+    modalEls = {
+      overlay: overlay,
+      dialog: overlay.firstElementChild || overlay.firstChild,
+      status: document.getElementById("fame-pin-modal-status"),
+      verifyBtn: document.getElementById("fame-pin-modal-verify-btn"),
+      closeBtn: document.getElementById("fame-pin-modal-close-btn"),
+      trigger: trigger,
+      sectionBtn: null
+    };
+    wireGroup("mv1");
+    wireGroup("mv2");
+    modalEls.verifyBtn.addEventListener("click", modalVerify);
+    modalEls.closeBtn.addEventListener("click", function () { closeModal(true); });
+    overlay.addEventListener("click", function (ev) {
+      if (ev.target === overlay) closeModal(true);
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && modalOpen) closeModal(true);
+    });
+    if (els.status) setModalStatus(els.status.textContent, els.status.className.indexOf("error") >= 0);
+  }
+
+  function openModal(fromElevate) {
+    if (!modalEls) return false;
+    if (!isLoggedIn()) { setStatus(t("loginFail"), true); return false; }
+    if (!pinSet) {
+      setStatus("Définissez d'abord vos deux PIN.", true);
+      return false;
+    }
+    applyModalLabels();
+    modalFromElevate = !!fromElevate;
+    modalVerifying = false;
+    clearGroup("mv1"); clearGroup("mv2");
+    if (els.status) setModalStatus(els.status.textContent, els.status.className.indexOf("error") >= 0);
+    modalEls.overlay.hidden = false;
+    modalOpen = true;
+    if (modalEls.trigger) modalEls.trigger.hidden = true;
+    if (modalEls.verifyBtn) modalEls.verifyBtn.disabled = !!lockedUntil;
+    focusFirstBox("mv1");
+    return true;
+  }
+
+  function closeModal(cancel) {
+    if (!modalEls || !modalOpen) return;
+    modalOpen = false;
+    modalVerifying = false;
+    clearGroup("mv1"); clearGroup("mv2");
+    setModalStatus("");
+    modalEls.overlay.hidden = true;
+    refreshTrigger();
+    if (cancel && elevateResolver) cancelElevate();
+  }
+
+  function modalVerify() {
+    if (!modalEls || !modalOpen) return;
+    var pin1 = readGroup("mv1");
+    var pin2 = readGroup("mv2");
+    if (!isPin(pin1) || !isPin(pin2)) {
+      setModalStatus(t("pinIncomplete"), true);
+      var boxes = groupInputs("mv1").concat(groupInputs("mv2"));
+      for (var i = 0; i < boxes.length; i++) {
+        if (!boxes[i].value) { boxes[i].focus(); return; }
+      }
+      focusFirstBox("mv1");
+      return;
+    }
+    // La boîte pilote la section : on recopie ses 8 chiffres dans les
+    // groupes v1/v2 puis on appelle la vérification existante — mêmes
+    // appels, mêmes sessions, mêmes verrouillages.
+    var v1 = groupInputs("v1");
+    var v2 = groupInputs("v2");
+    if (v1.length < 4 || v2.length < 4) {
+      setModalStatus(t("genericError"), true);
+      return;
+    }
+    for (var j = 0; j < 4; j++) {
+      v1[j].value = pin1.charAt(j);
+      v2[j].value = pin2.charAt(j);
+    }
+    pin1 = wipe(pin1); pin2 = wipe(pin2);
+    modalVerifying = true;
+    verifyPins();
   }
 
   /* ---------- jeton WB1 : proposition masqué par défaut (staging) ----------
@@ -857,6 +1079,20 @@
     ["new1", "new1c", "new2", "new2c", "cur1", "cur2", "v1", "v2"].forEach(wireGroup);
     wireKeypad("fame-pin-keypad-create", els.createPanel);
     wireKeypad("fame-pin-keypad-verify", els.verifyPanel);
+    // v1.1.0 : boîte flottante + bouton d'ouverture dans la section.
+    buildModal();
+    if (els.verifyPanel && modalEls && !document.getElementById("fame-pin-open-modal-btn")) {
+      var openBtn = document.createElement("button");
+      openBtn.id = "fame-pin-open-modal-btn";
+      openBtn.type = "button";
+      openBtn.className = "fame-pin-btn";
+      openBtn.textContent = t("openFloating");
+      openBtn.addEventListener("click", function () { openModal(false); });
+      var actions = els.verifyPanel.querySelector(".fame-pin-actions");
+      if (actions) actions.appendChild(openBtn);
+      else els.verifyPanel.appendChild(openBtn);
+      modalEls.sectionBtn = openBtn;
+    }
     if (els.createAccountBtn) els.createAccountBtn.addEventListener("click", createAccount);
     if (els.loginBtn) els.loginBtn.addEventListener("click", login);
     if (els.logoutBtn) els.logoutBtn.addEventListener("click", logout);
@@ -892,8 +1128,10 @@
   }
 
   global.FamePin = {
-    version: "1.0.0",
+    version: "1.1.0",
     init: init,
+    openPinBox: openModal,
+    closePinBox: closeModal,
     createAccount: createAccount,
     login: login,
     logout: logout,
