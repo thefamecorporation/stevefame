@@ -17,6 +17,8 @@
 <meta name="twitter:description" content="Rappeur et producteur, fondateur de The Fame Corporation (2017) et du label R3R Production.">
 <meta name="twitter:image" content="https://thefamecorporation.github.io/stevefame/assets/steve-fame-photo.jpg">
 <style>
+.skip-link{position:absolute;top:0;left:0;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;z-index:100}
+.skip-link:focus{width:auto;height:auto;margin:0;padding:10px 16px;overflow:visible;clip:auto;clip-path:none;background:#c00000;color:#fff;font-weight:bold}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#000;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6;overflow-x:hidden;padding-top:67px}
@@ -186,6 +188,8 @@ footer p{margin:10px 0}
 </style>
 </head>
 <body>
+<a href="#contenu" class="skip-link" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+<noscript><p style="text-align:center;padding:12px;background:#c00000;color:#fff;font-weight:bold;margin:0"><span data-fr="JavaScript est désactivé : le lecteur, les téléchargements MP3 et le changement de langue nécessitent JavaScript." data-en="JavaScript is disabled: the player, MP3 downloads and language switching require JavaScript.">JavaScript est désactivé : le lecteur, les téléchargements MP3 et le changement de langue nécessitent JavaScript.</span></p></noscript>
 <div id="top-banner"><img src="assets/steve-fame-banner.jpg" alt="Steve Fame" width="613" height="170"></div>
 <button id="menu-btn" aria-label="Menu" onclick="toggleMenu()"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
 <div id="menu-overlay" onclick="closeMenu()"></div>
@@ -243,7 +247,7 @@ footer p{margin:10px 0}
 <a href="#liens" onclick="showSection('liens');return false;" data-fr="Liens" data-en="Links">Liens</a>
 </nav>
 <div class="portals-bar" style="text-align:center;padding:8px 0"><span data-fr="Nos portails : " data-en="Our portals: ">Nos portails : </span><a href="https://thefamecorporation.github.io/famesoftware/">Fame Software</a> · <a href="https://thefamecorporation.github.io/thefamecorporation/">The Fame Corporation</a> · <a href="https://thefamecorporation.github.io/r3rproduction/">R3R Production</a></div>
-<main>
+<main id="contenu">
 <nav class="sommaire" aria-label="Sommaire" style="text-align:center;padding:10px 0"><strong data-fr="Sommaire" data-en="Contents">Sommaire</strong> : <a href="#biographie" onclick="showSection('biographie');return false;" data-fr="Biographie" data-en="Biography">Biographie</a> · <a href="#musique" onclick="showSection('musique');return false;" data-fr="Musique" data-en="Music">Musique</a> · <a href="#chiffres" onclick="showSection('chiffres');return false;" data-fr="En chiffres" data-en="In numbers">En chiffres</a> · <a href="#realisations" onclick="showSection('realisations');return false;" data-fr="Réalisations" data-en="Achievements">Réalisations</a> · <a href="#discographie" onclick="showSection('discographie');return false;" data-fr="Discographie" data-en="Discography">Discographie</a> · <a href="#lecteur" onclick="showSection('lecteur');return false;" data-fr="Lecteur" data-en="Player">Lecteur</a> · <a href="#instrumentaux" onclick="showSection('instrumentaux');return false;" data-fr="Instrumentaux" data-en="Instrumentals">Instrumentaux</a> · <a href="#stronger" onclick="showSection('stronger');return false;" data-fr="Stronger" data-en="Stronger">Stronger</a> · <a href="#videos" onclick="showSection('videos');return false;" data-fr="Vidéos" data-en="Videos">Vidéos</a> · <a href="#photos" onclick="showSection('photos');return false;" data-fr="Photos" data-en="Photos">Photos</a> · <a href="#label" onclick="showSection('label');return false;" data-fr="Le label" data-en="The label">Le label</a> · <a href="#liens" onclick="showSection('liens');return false;" data-fr="Liens" data-en="Links">Liens</a></nav>
 <div class="hero page-section active" id="accueil">
 <p class="kicker">All About Steve Fame</p>
