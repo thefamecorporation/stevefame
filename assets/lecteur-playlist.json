@@ -1,8 +1,8 @@
 {
-  "genere_le": "2026-12-03T23:24:34.321Z",
-  "total": 535,
-  "jouables": 279,
-  "non_jouables": 256,
+  "genere_le": "2026-12-04T18:06:59Z",
+  "total": 534,
+  "jouables": 328,
+  "non_jouables": 206,
   "titres": [
     {
       "titre": "Le Trc",
@@ -11,10 +11,12 @@
       "date_album": "2018-04-21",
       "pochette": "assets/covers/rza-intrumentals.jpg",
       "mid": "003ibPFd1tcYvM",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003ibPFd1tcYvM.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003ibPFd1tcYvM",
       "ecoute_label": "QQ Music",
+      "duree": "3:12",
+      "duree_s": 192.22,
       "audit": "inconnu"
     },
     {
@@ -24,10 +26,12 @@
       "date_album": "2018-04-21",
       "pochette": "assets/covers/rza-intrumentals.jpg",
       "mid": "003Li8k31RpYnS",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003Li8k31RpYnS.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003Li8k31RpYnS",
       "ecoute_label": "QQ Music",
+      "duree": "2:05",
+      "duree_s": 125,
       "audit": "inconnu"
     },
     {
@@ -37,10 +41,12 @@
       "date_album": "2018-04-21",
       "pochette": "assets/covers/rza-intrumentals.jpg",
       "mid": "002TIPFV43nSoi",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002TIPFV43nSoi.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002TIPFV43nSoi",
       "ecoute_label": "QQ Music",
+      "duree": "3:12",
+      "duree_s": 192,
       "audit": "inconnu"
     },
     {
@@ -54,6 +60,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004b5Y1M2snrrm",
       "ecoute_label": "QQ Music",
+      "duree": "3:18",
+      "duree_s": 197.56,
       "audit": "inconnu"
     },
     {
@@ -106,6 +114,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Yc6jX1JPBFw",
       "ecoute_label": "YouTube",
+      "duree": "3:18",
+      "duree_s": 198,
       "audit": "ok"
     },
     {
@@ -145,6 +155,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=etfPDAq1Lts",
       "ecoute_label": "YouTube",
+      "duree": "2:43",
+      "duree_s": 163,
       "audit": "melange"
     },
     {
@@ -156,8 +168,10 @@
       "mid": "002gle8U2W7i1u",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002gle8U2W7i1u.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=SMBs6z0_0Xg",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:05",
+      "duree_s": 124.71,
       "audit": "incertain"
     },
     {
@@ -171,6 +185,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=gMNkBNlUErA",
       "ecoute_label": "YouTube",
+      "duree": "3:12",
+      "duree_s": 192,
       "audit": "incertain"
     },
     {
@@ -184,6 +200,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=QOiVYK8sGHg",
       "ecoute_label": "YouTube",
+      "duree": "2:00",
+      "duree_s": 120.14,
       "audit": "incertain"
     },
     {
@@ -210,6 +228,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=LVphSPZBIPc",
       "ecoute_label": "YouTube",
+      "duree": "2:09",
+      "duree_s": 129,
       "audit": "ok"
     },
     {
@@ -236,6 +256,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=3wXhbl2RDNs",
       "ecoute_label": "YouTube",
+      "duree": "3:12",
+      "duree_s": 192,
       "audit": "melange"
     },
     {
@@ -349,8 +371,8 @@
       "date_album": "2018-07-07",
       "pochette": "assets/wiseband-l-honneur.jpg",
       "mid": "001L7ScI2N81fa",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001L7ScI2N81fa.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Xp_N0xga-2w",
       "ecoute_label": "YouTube",
       "audit": "inconnu"
@@ -392,6 +414,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=NnRSJAy-yMU",
       "ecoute_label": "YouTube",
+      "duree": "1:36",
+      "duree_s": 96.05,
       "audit": "ok"
     },
     {
@@ -418,6 +442,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Z5Iv3YtQA1c",
       "ecoute_label": "YouTube",
+      "duree": "3:30",
+      "duree_s": 210,
       "audit": "incertain"
     },
     {
@@ -481,8 +507,8 @@
       "mid": "002W0U8q3gzLUm",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002W0U8q3gzLUm.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=JZouPgm10c4",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -496,6 +522,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=2yPHJy_XOfs",
       "ecoute_label": "YouTube",
+      "duree": "2:48",
+      "duree_s": 168,
       "audit": "ok"
     },
     {
@@ -509,6 +537,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=sU433PboRxM",
       "ecoute_label": "YouTube",
+      "duree": "3:46",
+      "duree_s": 226,
       "audit": "incertain"
     },
     {
@@ -522,6 +552,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=tQ_PdceRU6Q",
       "ecoute_label": "YouTube",
+      "duree": "3:15",
+      "duree_s": 195.16,
       "audit": "ok"
     },
     {
@@ -535,6 +567,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=e0-xlsoaz6o",
       "ecoute_label": "YouTube",
+      "duree": "3:44",
+      "duree_s": 224,
       "audit": "ok"
     },
     {
@@ -548,6 +582,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=rEe6V7lknM4",
       "ecoute_label": "YouTube",
+      "duree": "2:48",
+      "duree_s": 168,
       "audit": "incertain"
     },
     {
@@ -561,6 +597,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=sSYD5M53bXk",
       "ecoute_label": "YouTube",
+      "duree": "2:41",
+      "duree_s": 161,
       "audit": "incertain"
     },
     {
@@ -574,6 +612,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/final-round",
       "ecoute_label": "Audiomack",
+      "duree": "4:35",
+      "duree_s": 275,
       "audit": "ok"
     },
     {
@@ -587,6 +627,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/shaolin-masta",
       "ecoute_label": "Audiomack",
+      "duree": "4:00",
+      "duree_s": 240,
       "audit": "ok"
     },
     {
@@ -600,10 +642,12 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/son-of-tha-dark-temple",
       "ecoute_label": "Audiomack",
+      "duree": "3:04",
+      "duree_s": 184,
       "audit": "ok"
     },
     {
-      "titre": "From Shaolin Dark Mountain",
+      "titre": "From Shaolin Dark Mountain Temple",
       "album": "Underground 2019 EP",
       "annee": "2019",
       "date_album": "2019-12-26",
@@ -613,6 +657,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=BteCe-cEtY8",
       "ecoute_label": "YouTube",
+      "duree": "5:30",
+      "duree_s": 330,
       "audit": "ok"
     },
     {
@@ -639,6 +685,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/7-technicz",
       "ecoute_label": "Audiomack",
+      "duree": "4:19",
+      "duree_s": 259,
       "audit": "ok"
     },
     {
@@ -650,8 +698,10 @@
       "mid": "003CIbVy2yiem8",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003CIbVy2yiem8.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=AurlHWBoSx8",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "4:10",
+      "duree_s": 250,
       "audit": "incertain"
     },
     {
@@ -665,6 +715,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/full-moon-fight",
       "ecoute_label": "Audiomack",
+      "duree": "2:35",
+      "duree_s": 155,
       "audit": "ok"
     },
     {
@@ -678,19 +730,23 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/steve-fame-1/song/cheerz",
       "ecoute_label": "Audiomack",
+      "duree": "4:05",
+      "duree_s": 245,
       "audit": "ok"
     },
     {
       "titre": "Sky Iz Tha Limit",
-      "album": "KINGDOM ALBUM",
-      "annee": "2019",
-      "date_album": "2019-12-01",
+      "album": "My Life's",
+      "annee": "2026",
+      "date_album": "2025-06-20",
       "pochette": "assets/covers/kingdom-album.jpg",
       "mid": "002Bxihm4a2in1",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002Bxihm4a2in1.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=d4W2Jm0CjcQ",
       "ecoute_label": "YouTube",
+      "duree": "3:00",
+      "duree_s": 180,
       "audit": "ok"
     },
     {
@@ -704,19 +760,23 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=5KZSIbzOcac",
       "ecoute_label": "YouTube",
+      "duree": "3:44",
+      "duree_s": 224,
       "audit": "ok"
     },
     {
       "titre": "G",
-      "album": "KINGDOM ALBUM",
-      "annee": "2019",
-      "date_album": "2019-12-01",
+      "album": "My Life's",
+      "annee": "2026",
+      "date_album": "2025-06-20",
       "pochette": "assets/covers/kingdom-album.jpg",
       "mid": "00198pwE0jy7HP",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/00198pwE0jy7HP.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=GsJC3pCEe9w",
       "ecoute_label": "YouTube",
+      "duree": "3:18",
+      "duree_s": 198,
       "audit": "ok"
     },
     {
@@ -730,6 +790,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Cbm24rY2r2k",
       "ecoute_label": "YouTube",
+      "duree": "2:31",
+      "duree_s": 151,
       "audit": "ok"
     },
     {
@@ -743,6 +805,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=xCooNRg-Y4A",
       "ecoute_label": "YouTube",
+      "duree": "3:17",
+      "duree_s": 197,
       "audit": "ok"
     },
     {
@@ -751,11 +815,13 @@
       "annee": "2019",
       "date_album": "2019-12-01",
       "pochette": "assets/covers/kingdom-album.jpg",
-      "mid": "000rxwH72R71Ur",
-      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000rxwH72R71Ur.mp3",
+      "mid": "best-of-1-piste-05",
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/best-of-1-piste-05.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=R2H7xERB6Zg",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:56",
+      "duree_s": 176,
       "audit": "incertain"
     },
     {
@@ -767,8 +833,8 @@
       "mid": "004gezqe4533Hk",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004gezqe4533Hk.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=u-VaASXxTEQ",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "incertain"
     },
     {
@@ -782,6 +848,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=ulrtzXAdTYA",
       "ecoute_label": "YouTube",
+      "duree": "2:17",
+      "duree_s": 136.97,
       "audit": "ok"
     },
     {
@@ -795,19 +863,23 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/steve-fame-1/song/peace-2-damn",
       "ecoute_label": "Audiomack",
+      "duree": "2:08",
+      "duree_s": 128,
       "audit": "ok"
     },
     {
       "titre": "Fame Style",
-      "album": "KINGDOM ALBUM",
-      "annee": "2019",
-      "date_album": "2019-12-01",
+      "album": "R3R",
+      "annee": "2026",
+      "date_album": "2020-01-03",
       "pochette": "assets/covers/kingdom-album.jpg",
       "mid": "004Dr0Ao1ruBo7",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004Dr0Ao1ruBo7.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=SWJDY-PB_FQ",
       "ecoute_label": "YouTube",
+      "duree": "2:22",
+      "duree_s": 141.96,
       "audit": "incertain"
     },
     {
@@ -821,6 +893,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/steve-fame-1/song/my-therapy",
       "ecoute_label": "Audiomack",
+      "duree": "1:58",
+      "duree_s": 118,
       "audit": "ok"
     },
     {
@@ -834,6 +908,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=ryDLxSvv5wI",
       "ecoute_label": "YouTube",
+      "duree": "1:36",
+      "duree_s": 96.05,
       "audit": "incertain"
     },
     {
@@ -860,6 +936,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/steve-fame-1/song/tha-rap-iz-dead",
       "ecoute_label": "Audiomack",
+      "duree": "2:30",
+      "duree_s": 150,
       "audit": "incertain"
     },
     {
@@ -873,6 +951,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003GhQGm0hRjrI",
       "ecoute_label": "QQ Music",
+      "duree": "3:00",
+      "duree_s": 180,
       "audit": "ok"
     },
     {
@@ -886,32 +966,38 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=8y4t_luTlrw",
       "ecoute_label": "YouTube",
+      "duree": "2:50",
+      "duree_s": 170,
       "audit": "ok"
     },
     {
       "titre": "I Like It Raw",
-      "album": "R3R",
-      "annee": "2020",
-      "date_album": "2020-01-03",
+      "album": "New Album",
+      "annee": "2025",
+      "date_album": "2025-01-01",
       "pochette": "assets/covers/r3r-ep.jpg",
       "mid": "004UiuwB1ABGjn",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004UiuwB1ABGjn.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=P-sx2QHWqNw",
       "ecoute_label": "YouTube",
+      "duree": "3:46",
+      "duree_s": 226,
       "audit": "ok"
     },
     {
       "titre": "Ultimate Victory G",
-      "album": "R3R",
-      "annee": "2020",
-      "date_album": "2020-01-03",
+      "album": "New Album",
+      "annee": "2025",
+      "date_album": "2025-01-01",
       "pochette": "assets/covers/r3r-ep.jpg",
       "mid": "000yg5Ua08Dge5",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000yg5Ua08Dge5.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=u6iiH0KtH3s",
       "ecoute_label": "YouTube",
+      "duree": "2:03",
+      "duree_s": 123,
       "audit": "ok"
     },
     {
@@ -925,6 +1011,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=ulrtzXAdTYA",
       "ecoute_label": "YouTube",
+      "duree": "2:17",
+      "duree_s": 137,
       "audit": "ok"
     },
     {
@@ -936,8 +1024,10 @@
       "mid": "004YFlz1388UiP",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004YFlz1388UiP.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=TlR656vhI3s",
+      "ecoute_url": "https://www.youtube.com/watch?v=BCnS0PSzaT0",
       "ecoute_label": "YouTube",
+      "duree": "4:09",
+      "duree_s": 249,
       "audit": "melange"
     },
     {
@@ -951,6 +1041,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=tQ_PdceRU6Q",
       "ecoute_label": "YouTube",
+      "duree": "3:15",
+      "duree_s": 195,
       "audit": "ok"
     },
     {
@@ -975,8 +1067,10 @@
       "mid": "003dtQEI1gypYx",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003dtQEI1gypYx.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=1qKQF8J840Q",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "3:23",
+      "duree_s": 203,
       "audit": "melange"
     },
     {
@@ -1001,8 +1095,8 @@
       "mid": "000CJbqG4Lg0yM",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000CJbqG4Lg0yM.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=cfn8u8vzfiI",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -1016,6 +1110,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=1zeVbv31JXM",
       "ecoute_label": "YouTube",
+      "duree": "3:48",
+      "duree_s": 228.48,
       "audit": "ok"
     },
     {
@@ -1027,8 +1123,10 @@
       "mid": "003DMtyU4ABKgt",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003DMtyU4ABKgt.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=CVlLH0tD5sI",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "1:53",
+      "duree_s": 113,
       "audit": "incertain"
     },
     {
@@ -1068,6 +1166,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/intro-wu-itz-hit",
       "ecoute_label": "Audiomack",
+      "duree": "1:38",
+      "duree_s": 98,
       "audit": "ok"
     },
     {
@@ -1097,7 +1197,7 @@
       "audit": "inconnu"
     },
     {
-      "titre": "Cut Up Your Head",
+      "titre": "Be in Tha Ring (Cut Up Your Head)",
       "album": "Wu Itz Hit !!! 2020",
       "annee": "2020",
       "date_album": "2020-04-01",
@@ -1107,6 +1207,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=8y4t_luTlrw",
       "ecoute_label": "YouTube",
+      "duree": "1:17",
+      "duree_s": 77.11,
       "audit": "incertain"
     },
     {
@@ -1120,6 +1222,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/i-drop-hit-now",
       "ecoute_label": "Audiomack",
+      "duree": "2:05",
+      "duree_s": 125,
       "audit": "ok"
     },
     {
@@ -1137,15 +1241,17 @@
     },
     {
       "titre": "SKY IZ THA LIMIT",
-      "album": "Wu Itz Hit !!! 2020",
-      "annee": "2020",
-      "date_album": "2020-04-01",
+      "album": "My Life's",
+      "annee": "2026",
+      "date_album": "2025-06-20",
       "pochette": "assets/covers/wu-itz-hit-2020.jpg",
       "mid": "001y34Le0kPWbH",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001y34Le0kPWbH.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=aSBigBHQtQU",
       "ecoute_label": "YouTube",
+      "duree": "3:00",
+      "duree_s": 180.09,
       "audit": "ok"
     },
     {
@@ -1157,8 +1263,8 @@
       "mid": "004UU7D1076qPB",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004UU7D1076qPB.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=Z5Iv3YtQA1c",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -1172,6 +1278,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=NnRSJAy-yMU",
       "ecoute_label": "YouTube",
+      "duree": "1:36",
+      "duree_s": 96,
       "audit": "ok"
     },
     {
@@ -1185,6 +1293,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=u-VaASXxTEQ",
       "ecoute_label": "YouTube",
+      "duree": "2:20",
+      "duree_s": 140,
       "audit": "ok"
     },
     {
@@ -1196,8 +1306,10 @@
       "mid": "002MKW7g4bmdGM",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002MKW7g4bmdGM.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=fici6G9o33I",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "5:31",
+      "duree_s": 331,
       "audit": "melange"
     },
     {
@@ -1214,7 +1326,7 @@
       "audit": "inconnu"
     },
     {
-      "titre": "WU 4 LIFE",
+      "titre": "Wu iz It ?!?",
       "album": "Wu Itz Hit !!! 2020",
       "annee": "2020",
       "date_album": "2020-04-01",
@@ -1224,6 +1336,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=ryDLxSvv5wI",
       "ecoute_label": "YouTube",
+      "duree": "1:36",
+      "duree_s": 96,
       "audit": "melange"
     },
     {
@@ -1233,8 +1347,8 @@
       "date_album": "2020-04-01",
       "pochette": "assets/covers/wu-itz-hit-2020.jpg",
       "mid": "003OmYYg4apnUW",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003OmYYg4apnUW.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=EnxzUyDNuq8",
       "ecoute_label": "YouTube",
       "audit": "melange"
@@ -1250,6 +1364,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/steve-fame-1/song/1234",
       "ecoute_label": "Audiomack",
+      "duree": "1:32",
+      "duree_s": 92,
       "audit": "ok"
     },
     {
@@ -1266,7 +1382,7 @@
       "audit": "inconnu"
     },
     {
-      "titre": "IN THA RING",
+      "titre": "Be in Tha Ring (Cut Up Your Head)",
       "album": "Kingdom 2020",
       "annee": "2020",
       "date_album": "2020-04-18",
@@ -1293,15 +1409,17 @@
     },
     {
       "titre": "Nada Sista",
-      "album": "Whatz Fukin That",
-      "annee": "2020",
-      "date_album": "2020-05-08",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/whatz-fukin-that.jpg",
       "mid": "00137nfu3arMdu",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/00137nfu3arMdu.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=nFCpUZe1jyI",
       "ecoute_label": "YouTube",
+      "duree": "2:43",
+      "duree_s": 163,
       "audit": "ok"
     },
     {
@@ -1318,7 +1436,7 @@
       "audit": "inconnu"
     },
     {
-      "titre": "La Lova",
+      "titre": "Papi Lova",
       "album": "Whatz Fukin That",
       "annee": "2020",
       "date_album": "2020-05-08",
@@ -1328,13 +1446,15 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=iGJBwiYXDRU",
       "ecoute_label": "YouTube",
+      "duree": "2:18",
+      "duree_s": 138,
       "audit": "melange"
     },
     {
       "titre": "Boosta",
-      "album": "Whatz Fukin That",
-      "annee": "2020",
-      "date_album": "2020-05-08",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/whatz-fukin-that.jpg",
       "mid": "000eSF7G2uwb1t",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000eSF7G2uwb1t.mp3",
@@ -1380,6 +1500,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=9ACtdU3LUKI",
       "ecoute_label": "YouTube",
+      "duree": "3:27",
+      "duree_s": 207,
       "audit": "ok"
     },
     {
@@ -1423,15 +1545,17 @@
     },
     {
       "titre": "Pria",
-      "album": "Whatz Fukin That",
-      "annee": "2020",
-      "date_album": "2020-05-08",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/whatz-fukin-that.jpg",
       "mid": "002FiMWT2wCNQC",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002FiMWT2wCNQC.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=crccK_Hxg0A",
       "ecoute_label": "YouTube",
+      "duree": "2:50",
+      "duree_s": 170,
       "audit": "ok"
     },
     {
@@ -1443,8 +1567,10 @@
       "mid": "000ZBKJM4RfxLl",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000ZBKJM4RfxLl.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=2-0QxEbHMJA",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "4:44",
+      "duree_s": 284,
       "audit": "melange"
     },
     {
@@ -1456,8 +1582,10 @@
       "mid": "0037M5Bz2Ds2jp",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0037M5Bz2Ds2jp.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=Gh1ziSva7cc",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "3:54",
+      "duree_s": 234,
       "audit": "incertain"
     },
     {
@@ -1527,15 +1655,17 @@
     },
     {
       "titre": "SPEEDZZZZ MASTA",
-      "album": "My Music EP 2020",
-      "annee": "2020",
-      "date_album": "2020-05-16",
+      "album": "NEXT ALBUM",
+      "annee": "2023",
+      "date_album": "2022-01-10",
       "pochette": "assets/covers/my-music-ep-2020.jpg",
       "mid": "002ge5yy13dBA5",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002ge5yy13dBA5.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=KI8f7KCqSis",
       "ecoute_label": "YouTube",
+      "duree": "2:04",
+      "duree_s": 124,
       "audit": "ok"
     },
     {
@@ -1549,12 +1679,14 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=66KuU6RsVTs",
       "ecoute_label": "YouTube",
+      "duree": "3:15",
+      "duree_s": 194.56,
       "audit": "ok"
     },
     {
       "titre": "U CoME DanCE BaBY",
-      "album": "My Music EP 2020",
-      "annee": "2020",
+      "album": "Just for the Lady'z",
+      "annee": "2026",
       "date_album": "2020-05-16",
       "pochette": "assets/covers/my-music-ep-2020.jpg",
       "mid": "000jHCe53Ak1lv",
@@ -1562,6 +1694,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=vtNIQnO1SH0",
       "ecoute_label": "YouTube",
+      "duree": "3:11",
+      "duree_s": 191,
       "audit": "ok"
     },
     {
@@ -1575,6 +1709,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=4ybB9E7GXu4",
       "ecoute_label": "YouTube",
+      "duree": "2:22",
+      "duree_s": 142.03,
       "audit": "ok"
     },
     {
@@ -1586,8 +1722,8 @@
       "mid": "001UuuEr0eXVQH",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001UuuEr0eXVQH.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=cfn8u8vzfiI",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -1609,11 +1745,13 @@
       "annee": "2020",
       "date_album": "2020-05-16",
       "pochette": "assets/covers/my-music-ep-2020.jpg",
-      "mid": "0049PrJy2sxfgy",
-      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0049PrJy2sxfgy.mp3",
+      "mid": "best-of-1-piste-07",
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/best-of-1-piste-07.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=CAyZCcKMM1s",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "3:14",
+      "duree_s": 194,
       "audit": "melange"
     },
     {
@@ -1625,8 +1763,8 @@
       "mid": "002veidS2N24ix",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002veidS2N24ix.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=j7Pr7XBTmhk",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -1640,6 +1778,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=xtk8VD5GSKA",
       "ecoute_label": "YouTube",
+      "duree": "4:06",
+      "duree_s": 246,
       "audit": "ok"
     },
     {
@@ -1653,6 +1793,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=68FB2eHDlTk",
       "ecoute_label": "YouTube",
+      "duree": "4:32",
+      "duree_s": 272,
       "audit": "ok"
     },
     {
@@ -1666,6 +1808,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=j7Pr7XBTmhk",
       "ecoute_label": "YouTube",
+      "duree": "5:45",
+      "duree_s": 345,
       "audit": "ok"
     },
     {
@@ -1679,6 +1823,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=9taH2xnkY18",
       "ecoute_label": "YouTube",
+      "duree": "4:57",
+      "duree_s": 297,
       "audit": "ok"
     },
     {
@@ -1692,6 +1838,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Dtl18UN-up0",
       "ecoute_label": "YouTube",
+      "duree": "4:20",
+      "duree_s": 260,
       "audit": "ok"
     },
     {
@@ -1705,6 +1853,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=j_zlkpqrNUQ",
       "ecoute_label": "YouTube",
+      "duree": "4:55",
+      "duree_s": 295,
       "audit": "ok"
     },
     {
@@ -1714,10 +1864,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "0023MH790VqE7z",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0023MH790VqE7z.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0023MH790VqE7z",
       "ecoute_label": "QQ Music",
+      "duree": "4:23",
+      "duree_s": 263,
       "audit": "inconnu"
     },
     {
@@ -1731,6 +1883,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=iuPg2OWcCfM",
       "ecoute_label": "YouTube",
+      "duree": "4:58",
+      "duree_s": 298,
       "audit": "inconnu"
     },
     {
@@ -1753,10 +1907,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "003yc9VH1afVcS",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003yc9VH1afVcS.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=ANVw9Pwx1lw",
       "ecoute_label": "YouTube",
+      "duree": "5:15",
+      "duree_s": 315,
       "audit": "inconnu"
     },
     {
@@ -1766,10 +1922,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "002AqBgv2ckdKj",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002AqBgv2ckdKj.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002AqBgv2ckdKj",
       "ecoute_label": "QQ Music",
+      "duree": "5:00",
+      "duree_s": 300,
       "audit": "inconnu"
     },
     {
@@ -1783,6 +1941,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0005A94S3BB3Oy",
       "ecoute_label": "QQ Music",
+      "duree": "4:06",
+      "duree_s": 246,
       "audit": "inconnu"
     },
     {
@@ -1792,10 +1952,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "003YDe9k32nnlm",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003YDe9k32nnlm.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=E9h2ZKOXkZI",
       "ecoute_label": "YouTube",
+      "duree": "4:51",
+      "duree_s": 291,
       "audit": "inconnu"
     },
     {
@@ -1822,6 +1984,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=AurlHWBoSx8",
       "ecoute_label": "YouTube",
+      "duree": "4:38",
+      "duree_s": 278,
       "audit": "inconnu"
     },
     {
@@ -1831,10 +1995,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "003G1ygw3oAUpd",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003G1ygw3oAUpd.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=OCRBc8ydWpY",
       "ecoute_label": "YouTube",
+      "duree": "4:53",
+      "duree_s": 293,
       "audit": "inconnu"
     },
     {
@@ -1844,10 +2010,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "0037xmHK45SsXd",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0037xmHK45SsXd.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0037xmHK45SsXd",
       "ecoute_label": "QQ Music",
+      "duree": "5:33",
+      "duree_s": 333,
       "audit": "inconnu"
     },
     {
@@ -1857,10 +2025,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "002tMygo1SsOah",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002tMygo1SsOah.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002tMygo1SsOah",
       "ecoute_label": "QQ Music",
+      "duree": "5:35",
+      "duree_s": 335,
       "audit": "inconnu"
     },
     {
@@ -1870,10 +2040,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "002Bnwx31I4693",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002Bnwx31I4693.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002Bnwx31I4693",
       "ecoute_label": "QQ Music",
+      "duree": "5:29",
+      "duree_s": 329,
       "audit": "inconnu"
     },
     {
@@ -1883,10 +2055,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "004GuQRA0tjpC3",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004GuQRA0tjpC3.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004GuQRA0tjpC3",
       "ecoute_label": "QQ Music",
+      "duree": "3:05",
+      "duree_s": 185,
       "audit": "inconnu"
     },
     {
@@ -1909,10 +2083,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "002ot0mW4cMUBk",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002ot0mW4cMUBk.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002ot0mW4cMUBk",
       "ecoute_label": "QQ Music",
+      "duree": "5:34",
+      "duree_s": 334,
       "audit": "inconnu"
     },
     {
@@ -1922,10 +2098,12 @@
       "date_album": "2020-06-02",
       "pochette": "assets/covers/2thatop-part1.jpg",
       "mid": "003o3R8C05cQEc",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003o3R8C05cQEc.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=1Kz_5nIZ9h8",
       "ecoute_label": "YouTube",
+      "duree": "3:09",
+      "duree_s": 189,
       "audit": "inconnu"
     },
     {
@@ -1948,10 +2126,12 @@
       "date_album": "2020-06-07",
       "pochette": "assets/covers/underground.jpg",
       "mid": "003Eqmmm1GkbLi",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003Eqmmm1GkbLi.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003Eqmmm1GkbLi",
       "ecoute_label": "QQ Music",
+      "duree": "1:53",
+      "duree_s": 113.45,
       "audit": "inconnu"
     },
     {
@@ -1965,6 +2145,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=6Q7c-BgKEQU",
       "ecoute_label": "YouTube",
+      "duree": "4:43",
+      "duree_s": 283,
       "audit": "ok"
     },
     {
@@ -1976,8 +2158,8 @@
       "mid": "003fzA0G0N8hQl",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003fzA0G0N8hQl.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=B5aMvb1W4W0",
-      "ecoute_label": "YouTube",
+      "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003fzA0G0N8hQl",
+      "ecoute_label": "QQ Music",
       "audit": "incertain"
     },
     {
@@ -1991,6 +2173,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000RWMER1btim6",
       "ecoute_label": "QQ Music",
+      "duree": "8:59",
+      "duree_s": 539,
       "audit": "inconnu"
     },
     {
@@ -2065,10 +2249,12 @@
       "date_album": "2020-06-10",
       "pochette": "assets/covers/2thatop-part2.jpg",
       "mid": "001seMKc30Ix8K",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001seMKc30Ix8K.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=p9dO4SdCehY",
       "ecoute_label": "YouTube",
+      "duree": "5:02",
+      "duree_s": 302,
       "audit": "inconnu"
     },
     {
@@ -2130,10 +2316,12 @@
       "date_album": "2020-06-10",
       "pochette": "assets/covers/2thatop-part2.jpg",
       "mid": "002L8yCS0ysLzu",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002L8yCS0ysLzu.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002L8yCS0ysLzu",
       "ecoute_label": "QQ Music",
+      "duree": "3:20",
+      "duree_s": 200,
       "audit": "inconnu"
     },
     {
@@ -2156,10 +2344,12 @@
       "date_album": "2020-06-10",
       "pochette": "assets/covers/2thatop-part2.jpg",
       "mid": "001w1j3c3x1GBU",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001w1j3c3x1GBU.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=evD-G_xfV-8",
       "ecoute_label": "YouTube",
+      "duree": "4:10",
+      "duree_s": 250,
       "audit": "inconnu"
     },
     {
@@ -2173,6 +2363,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004WPehL4OY5Yw",
       "ecoute_label": "QQ Music",
+      "duree": "5:25",
+      "duree_s": 325,
       "audit": "inconnu"
     },
     {
@@ -2182,10 +2374,12 @@
       "date_album": "2020-06-10",
       "pochette": "assets/covers/2thatop-part2.jpg",
       "mid": "001k7skU4JeyIl",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001k7skU4JeyIl.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=UfeiZNTicC4",
       "ecoute_label": "YouTube",
+      "duree": "5:32",
+      "duree_s": 332,
       "audit": "inconnu"
     },
     {
@@ -2212,6 +2406,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Rv8T5DZGetI",
       "ecoute_label": "YouTube",
+      "duree": "3:28",
+      "duree_s": 208,
       "audit": "ok"
     },
     {
@@ -2225,6 +2421,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/7m",
       "ecoute_label": "Audiomack",
+      "duree": "7:02",
+      "duree_s": 422,
       "audit": "ok"
     },
     {
@@ -2238,6 +2436,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/la-saga-2020",
       "ecoute_label": "Audiomack",
+      "duree": "4:26",
+      "duree_s": 266,
       "audit": "ok"
     },
     {
@@ -2247,10 +2447,12 @@
       "date_album": "2020-06-12",
       "pochette": "assets/covers/la-saga-2020.jpg",
       "mid": "0008A2K53dtnOd",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0008A2K53dtnOd.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0008A2K53dtnOd",
       "ecoute_label": "QQ Music",
+      "duree": "3:58",
+      "duree_s": 238,
       "audit": "inconnu"
     },
     {
@@ -2264,6 +2466,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/byesti",
       "ecoute_label": "Audiomack",
+      "duree": "3:44",
+      "duree_s": 224,
       "audit": "ok"
     },
     {
@@ -2273,10 +2477,12 @@
       "date_album": "2020-06-12",
       "pochette": "assets/covers/la-saga-2020.jpg",
       "mid": "0013A2jW3jKKFX",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0013A2jW3jKKFX.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=7DDIomamVS0",
       "ecoute_label": "YouTube",
+      "duree": "3:34",
+      "duree_s": 214,
       "audit": "inconnu"
     },
     {
@@ -2316,6 +2522,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/ctencore-le-fame",
       "ecoute_label": "Audiomack",
+      "duree": "2:50",
+      "duree_s": 170,
       "audit": "ok"
     },
     {
@@ -2329,6 +2537,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/7-eme",
       "ecoute_label": "Audiomack",
+      "duree": "1:49",
+      "duree_s": 109,
       "audit": "ok"
     },
     {
@@ -2342,6 +2552,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002CJq5B35EcpD",
       "ecoute_label": "QQ Music",
+      "duree": "2:00",
+      "duree_s": 120,
       "audit": "inconnu"
     },
     {
@@ -2355,6 +2567,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/la-suite",
       "ecoute_label": "Audiomack",
+      "duree": "17:16",
+      "duree_s": 1036,
       "audit": "ok"
     },
     {
@@ -2368,6 +2582,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/ldebut",
       "ecoute_label": "Audiomack",
+      "duree": "5:30",
+      "duree_s": 330,
       "audit": "ok"
     },
     {
@@ -2381,6 +2597,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=TlR656vhI3s",
       "ecoute_label": "YouTube",
+      "duree": "5:05",
+      "duree_s": 305,
       "audit": "ok"
     },
     {
@@ -2390,8 +2608,8 @@
       "date_album": "2020-07-01",
       "pochette": "assets/covers/2thatop-part3.jpg",
       "mid": "002ax2ZY3Ee02X",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002ax2ZY3Ee02X.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=_5o0mW_eHCE",
       "ecoute_label": "YouTube",
       "audit": "melange"
@@ -2407,6 +2625,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=PanBiYNd7N4",
       "ecoute_label": "YouTube",
+      "duree": "8:52",
+      "duree_s": 532,
       "audit": "incertain"
     },
     {
@@ -2420,6 +2640,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000zzmWJ3XlzZb",
       "ecoute_label": "QQ Music",
+      "duree": "4:15",
+      "duree_s": 255,
       "audit": "inconnu"
     },
     {
@@ -2431,8 +2653,8 @@
       "mid": "001bEN3K4Dwwst",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001bEN3K4Dwwst.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=FjNChwz0sWQ",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -2494,10 +2716,12 @@
       "date_album": "2020-07-01",
       "pochette": "assets/covers/2thatop-part3.jpg",
       "mid": "000M41aO116aue",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000M41aO116aue.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000M41aO116aue",
       "ecoute_label": "QQ Music",
+      "duree": "5:54",
+      "duree_s": 354,
       "audit": "inconnu"
     },
     {
@@ -2514,7 +2738,7 @@
       "audit": "inconnu"
     },
     {
-      "titre": "HOTEL CASSIDY & R.KELLY REMIX 2020",
+      "titre": "Hotel ft. Steve Fame",
       "album": "2ThaTop ... Part 3",
       "annee": "2020",
       "date_album": "2020-07-01",
@@ -2524,6 +2748,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004Blx3l2P5RLd",
       "ecoute_label": "QQ Music",
+      "duree": "6:56",
+      "duree_s": 416,
       "audit": "inconnu"
     },
     {
@@ -2533,10 +2759,12 @@
       "date_album": "2020-07-01",
       "pochette": "assets/covers/2thatop-part3.jpg",
       "mid": "004X3h1e4DmzqN",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004X3h1e4DmzqN.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=cfn8u8vzfiI",
       "ecoute_label": "YouTube",
+      "duree": "4:23",
+      "duree_s": 263,
       "audit": "inconnu"
     },
     {
@@ -2550,19 +2778,23 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0014MPAd2ZtKpB",
       "ecoute_label": "QQ Music",
+      "duree": "2:43",
+      "duree_s": 163,
       "audit": "inconnu"
     },
     {
       "titre": "Arriva",
-      "album": "Arriva Album 2020 (Special Edition)",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "004YzbjP0Iii1g",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004YzbjP0Iii1g.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=PwhUCDSEKN4",
       "ecoute_label": "YouTube",
+      "duree": "3:44",
+      "duree_s": 223.9,
       "audit": "ok"
     },
     {
@@ -2576,19 +2808,23 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0036pLAY0tRS83",
       "ecoute_label": "QQ Music",
+      "duree": "2:45",
+      "duree_s": 165,
       "audit": "inconnu"
     },
     {
       "titre": "Hit It",
-      "album": "Arriva Album 2020 (Special Edition)",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "NEXT ALBUM",
+      "annee": "2023",
+      "date_album": "2022-01-10",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "001FkcrC2Arwx0",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001FkcrC2Arwx0.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=mXbuAsvNnkE",
       "ecoute_label": "YouTube",
+      "duree": "3:00",
+      "duree_s": 180,
       "audit": "ok"
     },
     {
@@ -2602,6 +2838,8 @@
       "jouable": true,
       "ecoute_url": "https://soundcloud.com/stevefame/hip-hop-mondiale",
       "ecoute_label": "SoundCloud",
+      "duree": "3:35",
+      "duree_s": 215,
       "audit": "ok"
     },
     {
@@ -2628,6 +2866,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=iGJBwiYXDRU",
       "ecoute_label": "YouTube",
+      "duree": "2:18",
+      "duree_s": 137.83,
       "audit": "ok"
     },
     {
@@ -2645,28 +2885,32 @@
     },
     {
       "titre": "My Zugga",
-      "album": "Arriva Album 2020",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "Out of Tha Streetz",
+      "annee": "2021",
+      "date_album": "2021-09-25",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "003JYI1J3LvjuO",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003JYI1J3LvjuO.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=22MsfFEYsYw",
       "ecoute_label": "YouTube",
+      "duree": "5:01",
+      "duree_s": 301,
       "audit": "incertain"
     },
     {
       "titre": "Apprecia",
-      "album": "Arriva Album 2020",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "003amtw31603yD",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003amtw31603yD.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=E9aYdRCmmx8",
       "ecoute_label": "YouTube",
+      "duree": "3:51",
+      "duree_s": 231,
       "audit": "ok"
     },
     {
@@ -2676,30 +2920,32 @@
       "date_album": "2020-07-07",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "0017YDs706nyDu",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0017YDs706nyDu.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=bK3MPt-LGVM",
       "ecoute_label": "YouTube",
       "audit": "melange"
     },
     {
       "titre": "La Nova",
-      "album": "Arriva Album 2020",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "002tbK8Z4HXxMD",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002tbK8Z4HXxMD.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=zjaGZXE06u0",
       "ecoute_label": "YouTube",
+      "duree": "2:47",
+      "duree_s": 167,
       "audit": "ok"
     },
     {
       "titre": "Compredo",
-      "album": "Arriva Album 2020",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "003ZGdkZ07Sz2E",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003ZGdkZ07Sz2E.mp3",
@@ -2719,6 +2965,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=8L42ri3-SRo",
       "ecoute_label": "YouTube",
+      "duree": "3:36",
+      "duree_s": 216,
       "audit": "ok"
     },
     {
@@ -2730,21 +2978,25 @@
       "mid": "004RUEVH47Jz80",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004RUEVH47Jz80.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=JZouPgm10c4",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "5:19",
+      "duree_s": 319,
       "audit": "melange"
     },
     {
       "titre": "Ola Demonia",
-      "album": "Arriva Album 2020",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "001iCXvl4evH6s",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001iCXvl4evH6s.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=gl306AOSwOI",
       "ecoute_label": "YouTube",
+      "duree": "2:29",
+      "duree_s": 149,
       "audit": "ok"
     },
     {
@@ -2762,15 +3014,17 @@
     },
     {
       "titre": "Cluba Banga",
-      "album": "Arriva Album 2020",
-      "annee": "2020",
-      "date_album": "2020-07-07",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/arriva.jpg",
       "mid": "002w4yO90GNOAd",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002w4yO90GNOAd.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=cLIz5Y0ZtaU",
+      "ecoute_url": "https://www.youtube.com/watch?v=txugIWO6-WE",
       "ecoute_label": "YouTube",
+      "duree": "2:37",
+      "duree_s": 157,
       "audit": "incertain"
     },
     {
@@ -2810,12 +3064,14 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=66KuU6RsVTs",
       "ecoute_label": "YouTube",
+      "duree": "3:15",
+      "duree_s": 195,
       "audit": "ok"
     },
     {
       "titre": "U CoME DanCE BaBY",
-      "album": "MY MUSIC",
-      "annee": "2020",
+      "album": "Just for the Lady'z",
+      "annee": "2026",
       "date_album": "2020-07-10",
       "pochette": "assets/covers/my-music.jpg",
       "mid": "004JUHwB1vQCNF",
@@ -2823,6 +3079,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=vtNIQnO1SH0",
       "ecoute_label": "YouTube",
+      "duree": "3:11",
+      "duree_s": 191.38,
       "audit": "ok"
     },
     {
@@ -2836,6 +3094,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=4ybB9E7GXu4",
       "ecoute_label": "YouTube",
+      "duree": "2:22",
+      "duree_s": 142,
       "audit": "ok"
     },
     {
@@ -2847,8 +3107,8 @@
       "mid": "0001H4Km1ovwaa",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0001H4Km1ovwaa.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=cfn8u8vzfiI",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -2879,7 +3139,7 @@
     },
     {
       "titre": "Wanna Do It",
-      "album": "Streetz",
+      "album": "Wanna Do It",
       "annee": "2020",
       "date_album": "2020-07-10",
       "pochette": "assets/covers/streetz.jpg",
@@ -2888,6 +3148,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=6k9AIv5Gtbg",
       "ecoute_label": "YouTube",
+      "duree": "1:40",
+      "duree_s": 99.6,
       "audit": "ok"
     },
     {
@@ -2901,6 +3163,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=eqsfvh3ZmGs",
       "ecoute_label": "YouTube",
+      "duree": "3:13",
+      "duree_s": 192.74,
       "audit": "ok"
     },
     {
@@ -2912,8 +3176,10 @@
       "mid": "001OFJmz3uAsHb",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001OFJmz3uAsHb.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=AN3dHHzh0Ik",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:19",
+      "duree_s": 139,
       "audit": "melange"
     },
     {
@@ -2923,14 +3189,16 @@
       "date_album": "2020-07-10",
       "pochette": "assets/covers/streetz.jpg",
       "mid": "002CyrXp2I2tAx",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002CyrXp2I2tAx.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002CyrXp2I2tAx",
       "ecoute_label": "QQ Music",
+      "duree": "1:53",
+      "duree_s": 113.45,
       "audit": "inconnu"
     },
     {
-      "titre": "Tha Honor",
+      "titre": "Wack or Not 2019",
       "album": "Streetz",
       "annee": "2020",
       "date_album": "2020-07-10",
@@ -2938,8 +3206,10 @@
       "mid": "000Z6IWq2WHWt0",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000Z6IWq2WHWt0.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=o1Tf1ZdR3Hs",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "1:52",
+      "duree_s": 112,
       "audit": "melange"
     },
     {
@@ -2951,8 +3221,8 @@
       "mid": "001h1GEY3K0RLS",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001h1GEY3K0RLS.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=jZaHa_Je7lk",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -2964,8 +3234,10 @@
       "mid": "003zeW6P0DdYxw",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003zeW6P0DdYxw.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=g2GPhOnhHbE",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:53",
+      "duree_s": 173,
       "audit": "incertain"
     },
     {
@@ -2979,6 +3251,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=yTwYSSd2so4",
       "ecoute_label": "YouTube",
+      "duree": "1:54",
+      "duree_s": 114,
       "audit": "ok"
     },
     {
@@ -3005,6 +3279,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=6k9AIv5Gtbg",
       "ecoute_label": "YouTube",
+      "duree": "1:40",
+      "duree_s": 100,
       "audit": "ok"
     },
     {
@@ -3066,10 +3342,12 @@
       "date_album": "2020-07-14",
       "pochette": "assets/covers/la-wu-latina-ep-2020.jpg",
       "mid": "003l1sPi0jf5p7",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003l1sPi0jf5p7.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003l1sPi0jf5p7",
       "ecoute_label": "QQ Music",
+      "duree": "4:06",
+      "duree_s": 246,
       "audit": "inconnu"
     },
     {
@@ -3092,10 +3370,12 @@
       "date_album": "2020-07-14",
       "pochette": "assets/covers/la-wu-latina-ep-2020.jpg",
       "mid": "001uivYj2ShZjN",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001uivYj2ShZjN.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=3MRy5Vc6aG4",
       "ecoute_label": "YouTube",
+      "duree": "4:23",
+      "duree_s": 263,
       "audit": "inconnu"
     },
     {
@@ -3105,10 +3385,12 @@
       "date_album": "2020-07-14",
       "pochette": "assets/covers/la-wu-latina-ep-2020.jpg",
       "mid": "003QgLZa2egsdE",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003QgLZa2egsdE.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=lk5Lf04Y6rg",
       "ecoute_label": "YouTube",
+      "duree": "5:10",
+      "duree_s": 310,
       "audit": "inconnu"
     },
     {
@@ -3118,23 +3400,27 @@
       "date_album": "2020-07-14",
       "pochette": "assets/covers/la-wu-latina-ep-2020.jpg",
       "mid": "002hFIDt1f0j7P",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002hFIDt1f0j7P.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=UOeo-sXC0fg",
       "ecoute_label": "YouTube",
+      "duree": "5:01",
+      "duree_s": 301,
       "audit": "inconnu"
     },
     {
       "titre": "BANGA BANG",
-      "album": "La Wu Latina EP 2020",
-      "annee": "2020",
-      "date_album": "2020-07-14",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/la-wu-latina-ep-2020.jpg",
       "mid": "000OMD3S32ykE3",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000OMD3S32ykE3.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=cLIz5Y0ZtaU",
       "ecoute_label": "YouTube",
+      "duree": "3:54",
+      "duree_s": 234,
       "audit": "inconnu"
     },
     {
@@ -3170,10 +3456,12 @@
       "date_album": "2020-07-31",
       "pochette": "assets/covers/japan-style.jpg",
       "mid": "004HdWsR4Qj2Yv",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004HdWsR4Qj2Yv.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004HdWsR4Qj2Yv",
       "ecoute_label": "QQ Music",
+      "duree": "3:07",
+      "duree_s": 187,
       "audit": "inconnu"
     },
     {
@@ -3211,8 +3499,10 @@
       "mid": "002wcfxS2D2hnr",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002wcfxS2D2hnr.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=CVlLH0tD5sI",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "1:53",
+      "duree_s": 113.45,
       "audit": "ok"
     },
     {
@@ -3224,8 +3514,10 @@
       "mid": "00147gc03zET3y",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/00147gc03zET3y.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=o1Tf1ZdR3Hs",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "1:52",
+      "duree_s": 112.46,
       "audit": "melange"
     },
     {
@@ -3237,8 +3529,10 @@
       "mid": "0016OK7J3WOoKx",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0016OK7J3WOoKx.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=22MsfFEYsYw",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:19",
+      "duree_s": 139.25,
       "audit": "melange"
     },
     {
@@ -3252,6 +3546,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=eqsfvh3ZmGs",
       "ecoute_label": "YouTube",
+      "duree": "3:13",
+      "duree_s": 192.74,
       "audit": "ok"
     },
     {
@@ -3369,6 +3665,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=UtFq6m-xc9s",
       "ecoute_label": "YouTube",
+      "duree": "3:33",
+      "duree_s": 213,
       "audit": "ok"
     },
     {
@@ -3395,6 +3693,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=3zrgYsIwZ3g",
       "ecoute_label": "YouTube",
+      "duree": "3:20",
+      "duree_s": 200,
       "audit": "ok"
     },
     {
@@ -3408,6 +3708,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=7DDIomamVS0",
       "ecoute_label": "YouTube",
+      "duree": "3:34",
+      "duree_s": 214.2,
       "audit": "ok"
     },
     {
@@ -3460,6 +3762,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=nGhaU7hY7H8",
       "ecoute_label": "YouTube",
+      "duree": "1:36",
+      "duree_s": 96,
       "audit": "ok"
     },
     {
@@ -3497,8 +3801,10 @@
       "mid": "0018Q04E1dhYoz",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0018Q04E1dhYoz.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=zCc1GyvhH1g",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "3:09",
+      "duree_s": 189,
       "audit": "ok"
     },
     {
@@ -3512,6 +3818,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=1zeVbv31JXM",
       "ecoute_label": "YouTube",
+      "duree": "3:48",
+      "duree_s": 228,
       "audit": "ok"
     },
     {
@@ -3525,6 +3833,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=UPbSglbkjNk",
       "ecoute_label": "YouTube",
+      "duree": "1:53",
+      "duree_s": 113,
       "audit": "incertain"
     },
     {
@@ -3551,6 +3861,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=oRtfU2AjkB0",
       "ecoute_label": "YouTube",
+      "duree": "2:00",
+      "duree_s": 120,
       "audit": "ok"
     },
     {
@@ -3562,8 +3874,10 @@
       "mid": "003yI3GH0q6Nea",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003yI3GH0q6Nea.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=Wm06_GNWDnI",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "4:01",
+      "duree_s": 241,
       "audit": "incertain"
     },
     {
@@ -3585,11 +3899,13 @@
       "annee": "2021",
       "date_album": "2021-05-21",
       "pochette": "assets/covers/back-again.jpg",
-      "mid": "004SHciw0wpW2b",
-      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004SHciw0wpW2b.mp3",
+      "mid": "best-of-2-piste-01",
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/best-of-2-piste-01.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=5uC7vUqFtyg",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:43",
+      "duree_s": 163,
       "audit": "melange"
     },
     {
@@ -3601,8 +3917,8 @@
       "mid": "003vdUd21Zrf9k",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003vdUd21Zrf9k.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=KJglRIX862o",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "ok"
     },
     {
@@ -3616,6 +3932,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=oM867BINd1Y",
       "ecoute_label": "YouTube",
+      "duree": "3:06",
+      "duree_s": 186,
       "audit": "ok"
     },
     {
@@ -3629,6 +3947,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0015dzXn2SJcYK",
       "ecoute_label": "QQ Music",
+      "duree": "3:49",
+      "duree_s": 229.15,
       "audit": "inconnu"
     },
     {
@@ -3638,8 +3958,8 @@
       "date_album": "2021-06-17",
       "pochette": "assets/covers/strike-back-new-trackz.jpg",
       "mid": "0035Yy1v1TCBl8",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0035Yy1v1TCBl8.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=AurlHWBoSx8",
       "ecoute_label": "YouTube",
       "audit": "melange"
@@ -3653,8 +3973,10 @@
       "mid": "001dGNST39uKJY",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001dGNST39uKJY.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=5uC7vUqFtyg",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:43",
+      "duree_s": 163,
       "audit": "melange"
     },
     {
@@ -3671,7 +3993,7 @@
       "audit": "inconnu"
     },
     {
-      "titre": "Ambassador",
+      "titre": "Boom 2020",
       "album": "STRIKE BACK NEW TRACKZ",
       "annee": "2021",
       "date_album": "2021-06-17",
@@ -3679,8 +4001,10 @@
       "mid": "003qOUo12Z2yTl",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003qOUo12Z2yTl.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=fi0ZOZ2gvjs",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "3:00",
+      "duree_s": 180,
       "audit": "melange"
     },
     {
@@ -3707,6 +4031,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=loX_T58NUgw",
       "ecoute_label": "YouTube",
+      "duree": "3:44",
+      "duree_s": 224,
       "audit": "ok"
     },
     {
@@ -3720,6 +4046,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0041qzTv1zaopK",
       "ecoute_label": "QQ Music",
+      "duree": "2:39",
+      "duree_s": 159,
       "audit": "inconnu"
     },
     {
@@ -3731,21 +4059,23 @@
       "mid": "001ivQOJ3w0gbj",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001ivQOJ3w0gbj.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=6ern-v5UGSE",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
       "titre": "U All Suck",
-      "album": "STRIKE BACK NEW TRACKZ",
-      "annee": "2021",
-      "date_album": "2021-06-17",
+      "album": "My Life's",
+      "annee": "2026",
+      "date_album": "2025-06-20",
       "pochette": "assets/covers/strike-back-new-trackz.jpg",
       "mid": "001bCKwo1cKHp4",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001bCKwo1cKHp4.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=dkgRW0gxMsQ",
       "ecoute_label": "YouTube",
+      "duree": "1:50",
+      "duree_s": 109.82,
       "audit": "incertain"
     },
     {
@@ -3757,8 +4087,8 @@
       "mid": "004JOzhr3X7OBy",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004JOzhr3X7OBy.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=z6cF4pSUpZ0",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "incertain"
     },
     {
@@ -3772,6 +4102,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=v3b2pDB5iXE",
       "ecoute_label": "YouTube",
+      "duree": "2:08",
+      "duree_s": 128,
       "audit": "ok"
     },
     {
@@ -3783,8 +4115,10 @@
       "mid": "0030FN5x4IBTOe",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0030FN5x4IBTOe.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=JhQPVyZqwe8",
+      "ecoute_url": "https://www.youtube.com/watch?v=BCnS0PSzaT0",
       "ecoute_label": "YouTube",
+      "duree": "2:20",
+      "duree_s": 140,
       "audit": "melange"
     },
     {
@@ -3859,10 +4193,12 @@
       "date_album": "2021-09-25",
       "pochette": "assets/covers/out-of-tha-streetz.jpg",
       "mid": "003TwU8i3XAZWk",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003TwU8i3XAZWk.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003TwU8i3XAZWk",
       "ecoute_label": "QQ Music",
+      "duree": "2:34",
+      "duree_s": 153.73,
       "audit": "inconnu"
     },
     {
@@ -3928,6 +4264,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/001tcG4R2MDPB8",
       "ecoute_label": "QQ Music",
+      "duree": "2:21",
+      "duree_s": 141.03,
       "audit": "inconnu"
     },
     {
@@ -3967,6 +4305,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000hA3180508eC",
       "ecoute_label": "QQ Music",
+      "duree": "3:08",
+      "duree_s": 188,
       "audit": "inconnu"
     },
     {
@@ -3976,10 +4316,12 @@
       "date_album": "2021-09-25",
       "pochette": "assets/covers/out-of-tha-streetz.jpg",
       "mid": "004e1epI4NtsCL",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004e1epI4NtsCL.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=R7WM9mmk6XY",
       "ecoute_label": "YouTube",
+      "duree": "2:59",
+      "duree_s": 179,
       "audit": "inconnu"
     },
     {
@@ -3993,6 +4335,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000F3Ldz0wIfuW",
       "ecoute_label": "QQ Music",
+      "duree": "5:31",
+      "duree_s": 331.27,
       "audit": "inconnu"
     },
     {
@@ -4019,6 +4363,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/001AkKs73QBIHE",
       "ecoute_label": "QQ Music",
+      "duree": "2:59",
+      "duree_s": 179.41,
       "audit": "inconnu"
     },
     {
@@ -4045,6 +4391,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002KNh190GaK71",
       "ecoute_label": "QQ Music",
+      "duree": "2:47",
+      "duree_s": 167.42,
       "audit": "inconnu"
     },
     {
@@ -4067,10 +4415,12 @@
       "date_album": "2020-07-14",
       "pochette": "assets/covers/la-wu-latina-2021.jpg",
       "mid": "003l1sPi0jf5p7",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003l1sPi0jf5p7.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003l1sPi0jf5p7",
       "ecoute_label": "QQ Music",
+      "duree": "4:06",
+      "duree_s": 246,
       "audit": "inconnu"
     },
     {
@@ -4088,15 +4438,17 @@
     },
     {
       "titre": "Banga Bang",
-      "album": "La Wu Latina....",
-      "annee": "2021",
-      "date_album": "2021-08-28",
+      "album": "Arriva",
+      "annee": "2025",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/la-wu-latina-2021.jpg",
       "mid": "001NE16X26qW0m",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001NE16X26qW0m.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=cLIz5Y0ZtaU",
       "ecoute_label": "YouTube",
+      "duree": "3:54",
+      "duree_s": 234.43,
       "audit": "inconnu"
     },
     {
@@ -4149,6 +4501,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003oul081Hh9OW",
       "ecoute_label": "QQ Music",
+      "duree": "1:13",
+      "duree_s": 72.7,
       "audit": "inconnu"
     },
     {
@@ -4197,10 +4551,12 @@
       "date_album": "2021-11-07",
       "pochette": "assets/covers/beef-or-o-g.jpg",
       "mid": "001KlvO24VxCHH",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001KlvO24VxCHH.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/001KlvO24VxCHH",
       "ecoute_label": "QQ Music",
+      "duree": "2:20",
+      "duree_s": 140,
       "audit": "inconnu"
     },
     {
@@ -4214,6 +4570,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002x2yqT2uaH04",
       "ecoute_label": "QQ Music",
+      "duree": "2:25",
+      "duree_s": 145,
       "audit": "incertain"
     },
     {
@@ -4227,6 +4585,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=EQm-MDWI114",
       "ecoute_label": "YouTube",
+      "duree": "3:06",
+      "duree_s": 186,
       "audit": "ok"
     },
     {
@@ -4240,6 +4600,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/bla-bla-bla",
       "ecoute_label": "Audiomack",
+      "duree": "2:15",
+      "duree_s": 135,
       "audit": "ok"
     },
     {
@@ -4253,6 +4615,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000PlQIP0WHMxX",
       "ecoute_label": "QQ Music",
+      "duree": "2:10",
+      "duree_s": 130,
       "audit": "incertain"
     },
     {
@@ -4266,6 +4630,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=fufRI_Fi1ak",
       "ecoute_label": "YouTube",
+      "duree": "2:35",
+      "duree_s": 155,
       "audit": "ok"
     },
     {
@@ -4275,10 +4641,12 @@
       "date_album": "2021-12-24",
       "pochette": "assets/covers/anotha-album.jpg",
       "mid": "000wpsdy1NUYCg",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000wpsdy1NUYCg.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000wpsdy1NUYCg",
       "ecoute_label": "QQ Music",
+      "duree": "4:24",
+      "duree_s": 264,
       "audit": "inconnu"
     },
     {
@@ -4287,11 +4655,13 @@
       "annee": "2021",
       "date_album": "2021-12-24",
       "pochette": "assets/covers/anotha-album.jpg",
-      "mid": "004GRJDe47Gpll",
-      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004GRJDe47Gpll.mp3",
+      "mid": "thatz-that-shit",
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/thatz-that-shit.mp3",
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004GRJDe47Gpll",
       "ecoute_label": "QQ Music",
+      "duree": "3:09",
+      "duree_s": 189,
       "audit": "incertain"
     },
     {
@@ -4318,6 +4688,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0011JTpP02lZci",
       "ecoute_label": "QQ Music",
+      "duree": "3:52",
+      "duree_s": 232,
       "audit": "incertain"
     },
     {
@@ -4331,6 +4703,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=_pXq1AN7Gbs",
       "ecoute_label": "YouTube",
+      "duree": "2:46",
+      "duree_s": 166,
       "audit": "ok"
     },
     {
@@ -4344,6 +4718,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003BC1M3234TRx",
       "ecoute_label": "QQ Music",
+      "duree": "2:45",
+      "duree_s": 165,
       "audit": "melange"
     },
     {
@@ -4355,8 +4731,10 @@
       "mid": "000nsUG43RznT3",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000nsUG43RznT3.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=ZdJZDmCruv0",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:59",
+      "duree_s": 179,
       "audit": "ok"
     },
     {
@@ -4370,6 +4748,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000nVcnK44EmB0",
       "ecoute_label": "QQ Music",
+      "duree": "4:20",
+      "duree_s": 260,
       "audit": "incertain"
     },
     {
@@ -4383,6 +4763,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004Nn4p205Hw8Y",
       "ecoute_label": "QQ Music",
+      "duree": "4:20",
+      "duree_s": 260,
       "audit": "incertain"
     },
     {
@@ -4409,6 +4791,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=OA6CpwV5JhY",
       "ecoute_label": "YouTube",
+      "duree": "2:10",
+      "duree_s": 130.19,
       "audit": "ok"
     },
     {
@@ -4422,6 +4806,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/critique/song/diviser",
       "ecoute_label": "Audiomack",
+      "duree": "0:34",
+      "duree_s": 34,
       "audit": "ok"
     },
     {
@@ -4435,6 +4821,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/critique/song/la-lettre",
       "ecoute_label": "Audiomack",
+      "duree": "5:16",
+      "duree_s": 316,
       "audit": "ok"
     },
     {
@@ -4448,6 +4836,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/critique/song/caq",
       "ecoute_label": "Audiomack",
+      "duree": "4:21",
+      "duree_s": 261,
       "audit": "ok"
     },
     {
@@ -4461,6 +4851,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/funky-1",
       "ecoute_label": "Audiomack",
+      "duree": "2:10",
+      "duree_s": 130,
       "audit": "ok"
     },
     {
@@ -4474,6 +4866,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/critique/song/critique",
       "ecoute_label": "Audiomack",
+      "duree": "2:56",
+      "duree_s": 176,
       "audit": "ok"
     },
     {
@@ -4487,6 +4881,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/critique/song/la-magie",
       "ecoute_label": "Audiomack",
+      "duree": "6:17",
+      "duree_s": 377,
       "audit": "ok"
     },
     {
@@ -4500,6 +4896,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/critique/song/l-tat-assasine",
       "ecoute_label": "Audiomack",
+      "duree": "3:12",
+      "duree_s": 192,
       "audit": "ok"
     },
     {
@@ -4516,7 +4914,7 @@
       "audit": "inconnu"
     },
     {
-      "titre": "Anotha Track",
+      "titre": "Anotha Song",
       "album": "Anotha Album (Deluxe Edition)",
       "annee": "2022",
       "date_album": "2022-01-07",
@@ -4526,6 +4924,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=D-S1k2HUpKI",
       "ecoute_label": "YouTube",
+      "duree": "3:18",
+      "duree_s": 198,
       "audit": "incertain"
     },
     {
@@ -4535,10 +4935,12 @@
       "date_album": "2022-01-19",
       "pochette": "assets/covers/boom-boom.jpg",
       "mid": "004MUp0b0PU2ZO",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004MUp0b0PU2ZO.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004MUp0b0PU2ZO",
       "ecoute_label": "QQ Music",
+      "duree": "2:25",
+      "duree_s": 145,
       "audit": "inconnu"
     },
     {
@@ -4552,6 +4954,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/ask-ya-mommy",
       "ecoute_label": "Audiomack",
+      "duree": "4:24",
+      "duree_s": 264.05,
       "audit": "ok"
     },
     {
@@ -4569,15 +4973,17 @@
     },
     {
       "titre": "Backinthadayz",
-      "album": "BACKINTHADAYZ",
-      "annee": "2022",
-      "date_album": "2022-03-01",
+      "album": "NEXT ALBUM",
+      "annee": "2023",
+      "date_album": "2022-01-10",
       "pochette": "assets/covers/backinthadayz.jpg",
       "mid": "004N2QEH0to5Fp",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004N2QEH0to5Fp.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004N2QEH0to5Fp",
       "ecoute_label": "QQ Music",
+      "duree": "3:43",
+      "duree_s": 223,
       "audit": "inconnu"
     },
     {
@@ -4587,10 +4993,12 @@
       "date_album": "2022-03-01",
       "pochette": "assets/covers/backinthadayz.jpg",
       "mid": "001XB1MS3VSKVR",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001XB1MS3VSKVR.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/001XB1MS3VSKVR",
       "ecoute_label": "QQ Music",
+      "duree": "3:02",
+      "duree_s": 182,
       "audit": "inconnu"
     },
     {
@@ -4604,6 +5012,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=rjsL4R6BfNI",
       "ecoute_label": "YouTube",
+      "duree": "2:42",
+      "duree_s": 162,
       "audit": "ok"
     },
     {
@@ -4617,6 +5027,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/funky-1",
       "ecoute_label": "Audiomack",
+      "duree": "2:10",
+      "duree_s": 130,
       "audit": "ok"
     },
     {
@@ -4630,6 +5042,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/king-kong-acapella",
       "ecoute_label": "Audiomack",
+      "duree": "3:02",
+      "duree_s": 182,
       "audit": "ok"
     },
     {
@@ -4643,6 +5057,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/the-letter",
       "ecoute_label": "Audiomack",
+      "duree": "2:35",
+      "duree_s": 155,
       "audit": "ok"
     },
     {
@@ -4652,10 +5068,12 @@
       "date_album": "2022-03-01",
       "pochette": "assets/covers/backinthadayz.jpg",
       "mid": "000Ck3GT2n8m0Y",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000Ck3GT2n8m0Y.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000Ck3GT2n8m0Y",
       "ecoute_label": "QQ Music",
+      "duree": "1:22",
+      "duree_s": 82.05,
       "audit": "inconnu"
     },
     {
@@ -4682,6 +5100,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/wu-iz-it-2022",
       "ecoute_label": "Audiomack",
+      "duree": "1:45",
+      "duree_s": 105,
       "audit": "ok"
     },
     {
@@ -4691,23 +5111,27 @@
       "date_album": "2022-06-24",
       "pochette": "assets/covers/son-regard-de-feu.jpg",
       "mid": "0034D01T1iCDHz",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0034D01T1iCDHz.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=6aW60J0IbKM",
       "ecoute_label": "YouTube",
+      "duree": "3:35",
+      "duree_s": 215,
       "audit": "inconnu"
     },
     {
       "titre": "Backinthadayz",
-      "album": "WHAT",
-      "annee": "2022",
-      "date_album": "2022-07-08",
+      "album": "NEXT ALBUM",
+      "annee": "2023",
+      "date_album": "2022-01-10",
       "pochette": "assets/covers/what.jpg",
       "mid": "002mkMOl3seHpV",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002mkMOl3seHpV.mp3",
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002mkMOl3seHpV",
       "ecoute_label": "QQ Music",
+      "duree": "3:43",
+      "duree_s": 222.82,
       "audit": "ok"
     },
     {
@@ -4721,6 +5145,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000hyTQm32jnX5",
       "ecoute_label": "QQ Music",
+      "duree": "2:25",
+      "duree_s": 145.45,
       "audit": "ok"
     },
     {
@@ -4734,6 +5160,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/profession-mc",
       "ecoute_label": "Audiomack",
+      "duree": "1:22",
+      "duree_s": 82,
       "audit": "ok"
     },
     {
@@ -4821,10 +5249,12 @@
       "date_album": "2022-08-13",
       "pochette": "assets/covers/summertime-vibez.jpg",
       "mid": "001iBr5N3hE0oN",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001iBr5N3hE0oN.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=DuJlbwf1dMQ",
       "ecoute_label": "YouTube",
+      "duree": "2:51",
+      "duree_s": 171,
       "audit": "inconnu"
     },
     {
@@ -4834,10 +5264,12 @@
       "date_album": "2022-08-31",
       "pochette": "assets/covers/steve-fame-2021.jpg",
       "mid": "004JIVxI0skt6r",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004JIVxI0skt6r.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=KznpKGUL12c",
       "ecoute_label": "YouTube",
+      "duree": "2:50",
+      "duree_s": 170,
       "audit": "inconnu"
     },
     {
@@ -4847,10 +5279,12 @@
       "date_album": "2022-08-31",
       "pochette": "assets/covers/steve-fame-2021.jpg",
       "mid": "003jaMgF4Ga3mZ",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003jaMgF4Ga3mZ.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=B5aMvb1W4W0",
       "ecoute_label": "YouTube",
+      "duree": "2:40",
+      "duree_s": 160,
       "audit": "inconnu"
     },
     {
@@ -4860,10 +5294,12 @@
       "date_album": "2022-08-31",
       "pochette": "assets/covers/steve-fame-2021.jpg",
       "mid": "0049uN052cpscS",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0049uN052cpscS.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=SMBs6z0_0Xg",
       "ecoute_label": "YouTube",
+      "duree": "2:06",
+      "duree_s": 126,
       "audit": "inconnu"
     },
     {
@@ -4877,6 +5313,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000dzNwa3zwHnf",
       "ecoute_label": "QQ Music",
+      "duree": "2:15",
+      "duree_s": 135.07,
       "audit": "inconnu"
     },
     {
@@ -4890,6 +5328,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0042N4yM1ukEf2",
       "ecoute_label": "QQ Music",
+      "duree": "2:53",
+      "duree_s": 173,
       "audit": "inconnu"
     },
     {
@@ -4907,15 +5347,17 @@
     },
     {
       "titre": "Business Impro",
-      "album": "WHAT Pt. 2",
-      "annee": "2022",
-      "date_album": "2022-10-28",
+      "album": "NEXT ALBUM",
+      "annee": "2023",
+      "date_album": "2022-01-10",
       "pochette": "assets/covers/what-pt2.jpg",
       "mid": "000JLs7j11kM4d",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000JLs7j11kM4d.mp3",
       "jouable": true,
-      "ecoute_url": "https://audiomack.com/thastevefame/song/4",
-      "ecoute_label": "Audiomack",
+      "ecoute_url": "https://www.youtube.com/watch?v=unTZFXVypd4",
+      "ecoute_label": "YouTube",
+      "duree": "2:53",
+      "duree_s": 173,
       "audit": "ok"
     },
     {
@@ -4955,6 +5397,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/rlts",
       "ecoute_label": "Audiomack",
+      "duree": "1:30",
+      "duree_s": 90,
       "audit": "ok"
     },
     {
@@ -5033,6 +5477,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=vu3XdXxGAro",
       "ecoute_label": "YouTube",
+      "duree": "2:20",
+      "duree_s": 140.22,
       "audit": "ok"
     },
     {
@@ -5046,6 +5492,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/ouate",
       "ecoute_label": "Audiomack",
+      "duree": "4:16",
+      "duree_s": 256,
       "audit": "incertain"
     },
     {
@@ -5068,8 +5516,8 @@
       "date_album": "2022-08-12",
       "pochette": "assets/covers/what-part3.jpg",
       "mid": "003Q0xw808rRxO",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003Q0xw808rRxO.mp3",
+      "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003Q0xw808rRxO",
       "ecoute_label": "QQ Music",
       "audit": "inconnu"
@@ -5098,6 +5546,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/004Afmpb2iib3w",
       "ecoute_label": "QQ Music",
+      "duree": "1:59",
+      "duree_s": 119,
       "audit": "incertain"
     },
     {
@@ -5111,6 +5561,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003nLOh64OuI1j",
       "ecoute_label": "QQ Music",
+      "duree": "3:56",
+      "duree_s": 236,
       "audit": "inconnu"
     },
     {
@@ -5150,6 +5602,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003e0IXA1FvCOI",
       "ecoute_label": "QQ Music",
+      "duree": "2:28",
+      "duree_s": 148,
       "audit": "ok"
     },
     {
@@ -5176,6 +5630,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/drama",
       "ecoute_label": "Audiomack",
+      "duree": "3:08",
+      "duree_s": 188,
       "audit": "incertain"
     },
     {
@@ -5193,15 +5649,17 @@
     },
     {
       "titre": "Fame Style",
-      "album": "NEXT ALBUM",
-      "annee": "2022",
-      "date_album": "2022-01-10",
+      "album": "R3R",
+      "annee": "2026",
+      "date_album": "2020-01-03",
       "pochette": "assets/covers/next-album.jpg",
       "mid": "0006dZ6930BQWO",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0006dZ6930BQWO.mp3",
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0006dZ6930BQWO",
       "ecoute_label": "QQ Music",
+      "duree": "2:22",
+      "duree_s": 141.96,
       "audit": "ok"
     },
     {
@@ -5215,6 +5673,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002qAscT3ZWqcH",
       "ecoute_label": "QQ Music",
+      "duree": "3:30",
+      "duree_s": 210.23,
       "audit": "melange"
     },
     {
@@ -5254,6 +5714,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=beQOxuyP14s",
       "ecoute_label": "YouTube",
+      "duree": "2:29",
+      "duree_s": 149,
       "audit": "ok"
     },
     {
@@ -5267,6 +5729,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=JTvnR3Ubcvk",
       "ecoute_label": "YouTube",
+      "duree": "2:15",
+      "duree_s": 135,
       "audit": "ok"
     },
     {
@@ -5280,19 +5744,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=1l-97Hviies",
       "ecoute_label": "YouTube",
-      "audit": "ok"
-    },
-    {
-      "titre": "Thanedar",
-      "album": "Thanedar",
-      "annee": "2023",
-      "date_album": "2023-04-28",
-      "pochette": "assets/covers/thanedar.jpg",
-      "mid": "000srW233JX5p8",
-      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000srW233JX5p8.mp3",
-      "jouable": true,
-      "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/000srW233JX5p8",
-      "ecoute_label": "QQ Music",
+      "duree": "2:00",
+      "duree_s": 120,
       "audit": "ok"
     },
     {
@@ -5306,6 +5759,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/last-album",
       "ecoute_label": "Audiomack",
+      "duree": "2:02",
+      "duree_s": 122,
       "audit": "ok"
     },
     {
@@ -5319,6 +5774,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/heat",
       "ecoute_label": "Audiomack",
+      "duree": "2:13",
+      "duree_s": 133,
       "audit": "ok"
     },
     {
@@ -5332,6 +5789,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/monster",
       "ecoute_label": "Audiomack",
+      "duree": "2:57",
+      "duree_s": 177,
       "audit": "ok"
     },
     {
@@ -5345,6 +5804,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/fuk-it",
       "ecoute_label": "Audiomack",
+      "duree": "3:11",
+      "duree_s": 191,
       "audit": "ok"
     },
     {
@@ -5358,6 +5819,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=c4WmJ3X0040",
       "ecoute_label": "YouTube",
+      "duree": "1:19",
+      "duree_s": 79,
       "audit": "ok"
     },
     {
@@ -5371,6 +5834,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/hypnotize",
       "ecoute_label": "Audiomack",
+      "duree": "3:23",
+      "duree_s": 203,
       "audit": "ok"
     },
     {
@@ -5384,6 +5849,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/fugeela-remix",
       "ecoute_label": "Audiomack",
+      "duree": "2:47",
+      "duree_s": 167.23,
       "audit": "inconnu"
     },
     {
@@ -5397,6 +5864,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/soldiers-backup-ft-eminem-snoop-dogg",
       "ecoute_label": "Audiomack",
+      "duree": "2:55",
+      "duree_s": 175,
       "audit": "ok"
     },
     {
@@ -5410,6 +5879,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/dont-fuk-with-me",
       "ecoute_label": "Audiomack",
+      "duree": "2:41",
+      "duree_s": 161,
       "audit": "ok"
     },
     {
@@ -5423,6 +5894,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/4321-remix",
       "ecoute_label": "Audiomack",
+      "duree": "5:15",
+      "duree_s": 315,
       "audit": "ok"
     },
     {
@@ -5449,6 +5922,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/50-barz",
       "ecoute_label": "Audiomack",
+      "duree": "3:47",
+      "duree_s": 226.75,
       "audit": "inconnu"
     },
     {
@@ -5462,6 +5937,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/fightin",
       "ecoute_label": "Audiomack",
+      "duree": "3:34",
+      "duree_s": 214,
       "audit": "ok"
     },
     {
@@ -5473,8 +5950,10 @@
       "mid": "dangerous-mindz-remix",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/dangerous-mindz-remix.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=AnvFQrmZdtw",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "9:02",
+      "duree_s": 542,
       "audit": "ok"
     },
     {
@@ -5488,6 +5967,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=hDITcNoyB0U",
       "ecoute_label": "YouTube",
+      "duree": "2:20",
+      "duree_s": 140,
       "audit": "ok"
     },
     {
@@ -5499,8 +5980,10 @@
       "mid": "002YcG3H26HH7b",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002YcG3H26HH7b.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=iuPg2OWcCfM",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:37",
+      "duree_s": 157,
       "audit": "melange"
     },
     {
@@ -5514,6 +5997,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=CPIwfbdPCHY",
       "ecoute_label": "YouTube",
+      "duree": "3:15",
+      "duree_s": 195,
       "audit": "ok"
     },
     {
@@ -5525,8 +6010,8 @@
       "mid": "0037xLAy4UocDq",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0037xLAy4UocDq.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=cfn8u8vzfiI",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -5540,19 +6025,23 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Nh9hkLTfeSI",
       "ecoute_label": "YouTube",
+      "duree": "2:24",
+      "duree_s": 144,
       "audit": "ok"
     },
     {
       "titre": "Whatchu Want",
-      "album": "New Album",
-      "annee": "2025",
-      "date_album": "2025-01-01",
+      "album": "My Life's",
+      "annee": "2026",
+      "date_album": "2025-06-20",
       "pochette": "assets/covers/new-album.jpg",
       "mid": "001INvSM4ZF2B6",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001INvSM4ZF2B6.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=PK-zVQ9s46g",
       "ecoute_label": "YouTube",
+      "duree": "2:30",
+      "duree_s": 149.55,
       "audit": "ok"
     },
     {
@@ -5566,6 +6055,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=BYqLhE5dwpQ",
       "ecoute_label": "YouTube",
+      "duree": "2:37",
+      "duree_s": 157,
       "audit": "ok"
     },
     {
@@ -5579,6 +6070,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/0016UA0F3vmGiG",
       "ecoute_label": "QQ Music",
+      "duree": "2:31",
+      "duree_s": 151,
       "audit": "ok"
     },
     {
@@ -5592,6 +6085,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Pp9fsbWtB9g",
       "ecoute_label": "YouTube",
+      "duree": "2:30",
+      "duree_s": 150,
       "audit": "ok"
     },
     {
@@ -5631,6 +6126,8 @@
       "jouable": true,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/003KPPmt3jYSwW",
       "ecoute_label": "QQ Music",
+      "duree": "4:42",
+      "duree_s": 282,
       "audit": "incertain"
     },
     {
@@ -5694,8 +6191,8 @@
       "mid": "001ni5Q50BLRuh",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001ni5Q50BLRuh.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=Pp9fsbWtB9g",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "ok"
     },
     {
@@ -5720,8 +6217,10 @@
       "mid": "001x5Z9Q21XIwT",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001x5Z9Q21XIwT.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=usz3ce7qTro",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "2:47",
+      "duree_s": 167,
       "audit": "melange"
     },
     {
@@ -5746,8 +6245,8 @@
       "mid": "001YYIUD1JR1mO",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001YYIUD1JR1mO.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=TlR656vhI3s",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -5772,8 +6271,8 @@
       "mid": "003xYQSw3BhwqW",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003xYQSw3BhwqW.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=JZouPgm10c4",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "melange"
     },
     {
@@ -5791,15 +6290,17 @@
     },
     {
       "titre": "Wildz",
-      "album": "Wildz Album 2024",
-      "annee": "2024",
-      "date_album": "2024-07-31",
+      "album": "New Album",
+      "annee": "2025",
+      "date_album": "2025-01-01",
       "pochette": "assets/covers/wildz-album-2024.jpg",
       "mid": "001S2TRl3Ph9B0",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001S2TRl3Ph9B0.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=wa9B35H_rtI",
       "ecoute_label": "YouTube",
+      "duree": "2:51",
+      "duree_s": 171,
       "audit": "ok"
     },
     {
@@ -5895,15 +6396,17 @@
     },
     {
       "titre": "Neva Come Back Ya",
-      "album": "General Fame",
-      "annee": "2024",
-      "date_album": "2024-09-28",
+      "album": "Tha Short Story",
+      "annee": "2026",
+      "date_album": "2026-01-31",
       "pochette": "assets/covers/general-fame.jpg",
       "mid": "00123ZDO1UZR2S",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/00123ZDO1UZR2S.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=uhZUK-acgaA",
       "ecoute_label": "YouTube",
+      "duree": "2:26",
+      "duree_s": 146,
       "audit": "ok"
     },
     {
@@ -5930,6 +6433,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=FExW6eJUxqg",
       "ecoute_label": "YouTube",
+      "duree": "3:29",
+      "duree_s": 209,
       "audit": "ok"
     },
     {
@@ -5993,8 +6498,8 @@
       "mid": "001pATAL1U9s86",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001pATAL1U9s86.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=z6cF4pSUpZ0",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
       "audit": "incertain"
     },
     {
@@ -6047,6 +6552,8 @@
       "jouable": true,
       "ecoute_url": "https://audiomack.com/thastevefame/song/king-kong",
       "ecoute_label": "Audiomack",
+      "duree": "3:02",
+      "duree_s": 181.58,
       "audit": "ok"
     },
     {
@@ -6060,6 +6567,8 @@
       "jouable": false,
       "ecoute_url": "https://y.qq.com/n/ryqq/songDetail/002AqZC32gwzCV",
       "ecoute_label": "QQ Music",
+      "duree": "2:38",
+      "duree_s": 158,
       "audit": "inconnu"
     },
     {
@@ -6084,8 +6593,10 @@
       "mid": "003Z7Y0709Ctve",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003Z7Y0709Ctve.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=28__nVaV-hs",
+      "ecoute_url": "https://www.youtube.com/watch?v=GDQnqJNRZSU",
       "ecoute_label": "YouTube",
+      "duree": "1:48",
+      "duree_s": 108,
       "audit": "ok"
     },
     {
@@ -6099,6 +6610,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=rl_tzqvJizs",
       "ecoute_label": "YouTube",
+      "duree": "3:56",
+      "duree_s": 236,
       "audit": "incertain"
     },
     {
@@ -6112,71 +6625,83 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=UndHT7J1Ss4",
       "ecoute_label": "YouTube",
+      "duree": "3:27",
+      "duree_s": 207,
       "audit": "ok"
     },
     {
       "titre": "Nieti",
-      "album": "Nuovo Giorno",
+      "album": "Arriva",
       "annee": "2025",
-      "date_album": "2025-06-06",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/nuovo-giorno.jpg",
       "mid": "0040h2Nw2gCkwg",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0040h2Nw2gCkwg.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=z6cF4pSUpZ0",
       "ecoute_label": "YouTube",
+      "duree": "3:31",
+      "duree_s": 211,
       "audit": "incertain"
     },
     {
       "titre": "Ferre",
-      "album": "Nuovo Giorno",
+      "album": "Arriva",
       "annee": "2025",
-      "date_album": "2025-06-06",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/nuovo-giorno.jpg",
       "mid": "003Acrih1WFnTo",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003Acrih1WFnTo.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=1xEce0sVmxk",
       "ecoute_label": "YouTube",
+      "duree": "2:50",
+      "duree_s": 169.95,
       "audit": "ok"
     },
     {
       "titre": "Si Amora",
-      "album": "Nuovo Giorno",
+      "album": "Arriva",
       "annee": "2025",
-      "date_album": "2025-06-06",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/nuovo-giorno.jpg",
       "mid": "004QKnF71Awrsv",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004QKnF71Awrsv.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=04mu1aCx8cQ",
       "ecoute_label": "YouTube",
+      "duree": "2:31",
+      "duree_s": 150.94,
       "audit": "ok"
     },
     {
       "titre": "Siempre",
-      "album": "Nuovo Giorno",
+      "album": "Arriva",
       "annee": "2025",
-      "date_album": "2025-06-06",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/nuovo-giorno.jpg",
       "mid": "003RgFvw185ezk",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/003RgFvw185ezk.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=o7-Yq2_qMZs",
       "ecoute_label": "YouTube",
+      "duree": "2:14",
+      "duree_s": 133.99,
       "audit": "ok"
     },
     {
       "titre": "Sia",
-      "album": "Nuovo Giorno",
+      "album": "Arriva",
       "annee": "2025",
-      "date_album": "2025-06-06",
+      "date_album": "2025-08-09",
       "pochette": "assets/covers/nuovo-giorno.jpg",
       "mid": "002iVfrm3WkBT0",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002iVfrm3WkBT0.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=8vMmKHrX__o",
       "ecoute_label": "YouTube",
+      "duree": "1:13",
+      "duree_s": 73,
       "audit": "ok"
     },
     {
@@ -6251,10 +6776,12 @@
       "date_album": "2022-08-13",
       "pochette": "assets/covers/summertime-vibez.jpg",
       "mid": "001iBr5N3hE0oN",
-      "mp3_url": null,
-      "jouable": false,
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001iBr5N3hE0oN.mp3",
+      "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=DuJlbwf1dMQ",
       "ecoute_label": "YouTube",
+      "duree": "2:51",
+      "duree_s": 171,
       "audit": "inconnu"
     },
     {
@@ -6268,6 +6795,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=z6cF4pSUpZ0",
       "ecoute_label": "YouTube",
+      "duree": "3:31",
+      "duree_s": 211.07,
       "audit": "incertain"
     },
     {
@@ -6281,6 +6810,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=1xEce0sVmxk",
       "ecoute_label": "YouTube",
+      "duree": "2:50",
+      "duree_s": 170,
       "audit": "ok"
     },
     {
@@ -6294,6 +6825,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=04mu1aCx8cQ",
       "ecoute_label": "YouTube",
+      "duree": "2:31",
+      "duree_s": 151,
       "audit": "ok"
     },
     {
@@ -6307,6 +6840,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=o7-Yq2_qMZs",
       "ecoute_label": "YouTube",
+      "duree": "2:14",
+      "duree_s": 134,
       "audit": "ok"
     },
     {
@@ -6320,6 +6855,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=PwhUCDSEKN4",
       "ecoute_label": "YouTube",
+      "duree": "3:44",
+      "duree_s": 224,
       "audit": "ok"
     },
     {
@@ -6344,8 +6881,10 @@
       "mid": "00168Vsi2oZbVA",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/00168Vsi2oZbVA.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=SpUjlTs9a7A",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "4:03",
+      "duree_s": 243,
       "audit": "ok"
     },
     {
@@ -6359,19 +6898,23 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=DRgCeYAyBlo",
       "ecoute_label": "YouTube",
+      "duree": "3:02",
+      "duree_s": 182,
       "audit": "ok"
     },
     {
       "titre": "Get Up",
-      "album": "My Life's",
-      "annee": "2025",
-      "date_album": "2025-06-20",
+      "album": "Out of Tha Streetz",
+      "annee": "2021",
+      "date_album": "2021-09-25",
       "pochette": "assets/steve-fame-my-lifes.jpg",
       "mid": "000ZKimA03uo8G",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000ZKimA03uo8G.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=RClpPEQwhGQ",
       "ecoute_label": "YouTube",
+      "duree": "3:02",
+      "duree_s": 182,
       "audit": "ok"
     },
     {
@@ -6385,12 +6928,14 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=cSqvjFuFrso",
       "ecoute_label": "YouTube",
+      "duree": "3:08",
+      "duree_s": 188,
       "audit": "ok"
     },
     {
       "titre": "In2thaMic Pt.2",
-      "album": "My Life's",
-      "annee": "2025",
+      "album": "In2Thamic Pt.2",
+      "annee": "2026",
       "date_album": "2025-06-20",
       "pochette": "assets/steve-fame-my-lifes.jpg",
       "mid": "003ttD3b3EviT9",
@@ -6398,6 +6943,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=x7o30SBwRiQ",
       "ecoute_label": "YouTube",
+      "duree": "2:40",
+      "duree_s": 160,
       "audit": "ok"
     },
     {
@@ -6411,6 +6958,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=hf53tYbU-f0",
       "ecoute_label": "YouTube",
+      "duree": "2:16",
+      "duree_s": 136.01,
       "audit": "ok"
     },
     {
@@ -6424,6 +6973,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=6ern-v5UGSE",
       "ecoute_label": "YouTube",
+      "duree": "3:49",
+      "duree_s": 229,
       "audit": "ok"
     },
     {
@@ -6435,8 +6986,10 @@
       "mid": "002ar7pH3DRBUV",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002ar7pH3DRBUV.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=kVs2FoUIlgc",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "1:53",
+      "duree_s": 113.45,
       "audit": "incertain"
     },
     {
@@ -6450,6 +7003,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=c4WmJ3X0040",
       "ecoute_label": "YouTube",
+      "duree": "1:19",
+      "duree_s": 79,
       "audit": "ok"
     },
     {
@@ -6519,15 +7074,17 @@
     },
     {
       "titre": "On Top",
-      "album": "On Top (Bonus Track)",
+      "album": "Tha Album",
       "annee": "2026",
-      "date_album": "2026-01-22",
+      "date_album": "2026-01-30",
       "pochette": "assets/covers/on-top.jpg",
       "mid": "002rxuqX2DNLqL",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002rxuqX2DNLqL.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=zZq_2_IKMF4",
       "ecoute_label": "YouTube",
+      "duree": "2:36",
+      "duree_s": 156.07,
       "audit": "ok"
     },
     {
@@ -6541,6 +7098,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=0nF9LxYo4u8",
       "ecoute_label": "YouTube",
+      "duree": "1:08",
+      "duree_s": 68,
       "audit": "ok"
     },
     {
@@ -6552,8 +7111,10 @@
       "mid": "0029uU5d16hvEj",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/0029uU5d16hvEj.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=txugIWO6-WE",
-      "ecoute_label": "YouTube",
+      "ecoute_url": null,
+      "ecoute_label": null,
+      "duree": "3:13",
+      "duree_s": 193,
       "audit": "melange"
     },
     {
@@ -6567,6 +7128,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=zZq_2_IKMF4",
       "ecoute_label": "YouTube",
+      "duree": "2:36",
+      "duree_s": 156,
       "audit": "ok"
     },
     {
@@ -6580,6 +7143,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=6wIHLurT14I",
       "ecoute_label": "YouTube",
+      "duree": "2:23",
+      "duree_s": 143,
       "audit": "ok"
     },
     {
@@ -6588,11 +7153,13 @@
       "annee": "2026",
       "date_album": "2026-01-30",
       "pochette": "assets/covers/tha-album.jpg",
-      "mid": "000KBcCu029F2N",
-      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000KBcCu029F2N.mp3",
+      "mid": "002HuTaO3Ewfk2",
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002HuTaO3Ewfk2.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=8Q8USUeYN_A",
+      "ecoute_url": "https://www.youtube.com/watch?v=QtYVLR6k1Jc",
       "ecoute_label": "YouTube",
+      "duree": "3:50",
+      "duree_s": 230,
       "audit": "ok"
     },
     {
@@ -6606,6 +7173,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=f2dPA2BtJK0",
       "ecoute_label": "YouTube",
+      "duree": "2:43",
+      "duree_s": 163,
       "audit": "ok"
     },
     {
@@ -6632,6 +7201,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=mTfFjnlEl_I",
       "ecoute_label": "YouTube",
+      "duree": "3:55",
+      "duree_s": 235,
       "audit": "ok"
     },
     {
@@ -6645,6 +7216,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=q3ncEBHTJDw",
       "ecoute_label": "YouTube",
+      "duree": "2:21",
+      "duree_s": 141,
       "audit": "ok"
     },
     {
@@ -6658,6 +7231,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=-dv9OKteDLo",
       "ecoute_label": "YouTube",
+      "duree": "4:22",
+      "duree_s": 262,
       "audit": "ok"
     },
     {
@@ -6671,6 +7246,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=DRgCeYAyBlo",
       "ecoute_label": "YouTube",
+      "duree": "3:02",
+      "duree_s": 182,
       "audit": "ok"
     },
     {
@@ -6692,11 +7269,13 @@
       "annee": "2026",
       "date_album": "2026-01-30",
       "pochette": "assets/covers/finish-hit.jpg",
-      "mid": "002HuTaO3Ewfk2",
-      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/002HuTaO3Ewfk2.mp3",
+      "mid": "000KBcCu029F2N",
+      "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000KBcCu029F2N.mp3",
       "jouable": true,
-      "ecoute_url": "https://www.youtube.com/watch?v=QtYVLR6k1Jc",
+      "ecoute_url": "https://www.youtube.com/watch?v=8Q8USUeYN_A",
       "ecoute_label": "YouTube",
+      "duree": "2:43",
+      "duree_s": 163,
       "audit": "incertain"
     },
     {
@@ -6714,7 +7293,7 @@
     },
     {
       "titre": "Dat'z Gangsta",
-      "album": "Dat'z Gangsta (Exclusive Tracks)",
+      "album": "Dat'z Gangsta (Exclusive Tracks) (single)",
       "annee": "2026",
       "date_album": "2026-01-30",
       "pochette": "assets/covers/dat-z-gangsta.jpg",
@@ -6723,6 +7302,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Uzc6O4dCDbA",
       "ecoute_label": "YouTube",
+      "duree": "2:57",
+      "duree_s": 177,
       "audit": "ok"
     },
     {
@@ -6736,6 +7317,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=KnFnCAMek08",
       "ecoute_label": "YouTube",
+      "duree": "3:39",
+      "duree_s": 219,
       "audit": "ok"
     },
     {
@@ -6749,6 +7332,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=7zivp64RIwQ",
       "ecoute_label": "YouTube",
+      "duree": "2:28",
+      "duree_s": 148,
       "audit": "ok"
     },
     {
@@ -6762,6 +7347,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=_sU4uMGA_fE",
       "ecoute_label": "YouTube",
+      "duree": "2:23",
+      "duree_s": 143,
       "audit": "ok"
     },
     {
@@ -6775,6 +7362,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=nZoXSPvWH6Q",
       "ecoute_label": "YouTube",
+      "duree": "1:26",
+      "duree_s": 86,
       "audit": "ok"
     },
     {
@@ -6788,19 +7377,23 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=5aH0dWrm3xM",
       "ecoute_label": "YouTube",
+      "duree": "4:29",
+      "duree_s": 269,
       "audit": "ok"
     },
     {
       "titre": "Whatchu want",
-      "album": "My Life's (Bonus Tracks)",
+      "album": "My Life's",
       "annee": "2026",
-      "date_album": "2026-07-24",
+      "date_album": "2025-06-20",
       "pochette": "assets/steve-fame-my-lifes.jpg",
       "mid": "000ZoykI3RgZN1",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000ZoykI3RgZN1.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=PK-zVQ9s46g",
       "ecoute_label": "YouTube",
+      "duree": "2:30",
+      "duree_s": 150,
       "audit": "ok"
     },
     {
@@ -6814,6 +7407,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=vu3XdXxGAro",
       "ecoute_label": "YouTube",
+      "duree": "2:20",
+      "duree_s": 140.22,
       "audit": "ok"
     },
     {
@@ -6827,45 +7422,53 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=KJglRIX862o",
       "ecoute_label": "YouTube",
+      "duree": "3:00",
+      "duree_s": 180,
       "audit": "ok"
     },
     {
       "titre": "U All Suck",
-      "album": "My Life's (Bonus Tracks)",
+      "album": "My Life's",
       "annee": "2026",
-      "date_album": "2026-07-24",
+      "date_album": "2025-06-20",
       "pochette": "assets/steve-fame-my-lifes.jpg",
       "mid": "000AoV1U2ycnnb",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/000AoV1U2ycnnb.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=dkgRW0gxMsQ",
       "ecoute_label": "YouTube",
+      "duree": "1:50",
+      "duree_s": 110,
       "audit": "ok"
     },
     {
       "titre": "Sum Reggaeton",
-      "album": "My Life's (Bonus Tracks)",
+      "album": "My Life's",
       "annee": "2026",
-      "date_album": "2026-07-24",
+      "date_album": "2025-06-20",
       "pochette": "assets/steve-fame-my-lifes.jpg",
       "mid": "004HDPJC3i1xs1",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004HDPJC3i1xs1.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=Mmlms18HV2M",
       "ecoute_label": "YouTube",
+      "duree": "1:56",
+      "duree_s": 116,
       "audit": "ok"
     },
     {
       "titre": "Warrior (Skit)",
-      "album": "My Life's (Bonus Tracks)",
+      "album": "My Life's",
       "annee": "2026",
-      "date_album": "2026-07-24",
+      "date_album": "2025-06-20",
       "pochette": "assets/steve-fame-my-lifes.jpg",
       "mid": "004I7xDd4FL11A",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/004I7xDd4FL11A.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=9lMCxeS6-k8",
       "ecoute_label": "YouTube",
+      "duree": "1:44",
+      "duree_s": 104,
       "audit": "ok"
     },
     {
@@ -6879,6 +7482,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=TKO6TZslAc4",
       "ecoute_label": "YouTube",
+      "duree": "4:39",
+      "duree_s": 279,
       "audit": "ok"
     },
     {
@@ -6892,6 +7497,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=-LisR-mQJdE",
       "ecoute_label": "YouTube",
+      "duree": "2:33",
+      "duree_s": 153,
       "audit": "ok"
     },
     {
@@ -6905,6 +7512,8 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=DFAd8ztjSek",
       "ecoute_label": "YouTube",
+      "duree": "2:33",
+      "duree_s": 153,
       "audit": "ok"
     },
     {
@@ -6918,32 +7527,38 @@
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=RaFDnndOJk4",
       "ecoute_label": "YouTube",
+      "duree": "1:58",
+      "duree_s": 118,
       "audit": "ok"
     },
     {
       "titre": "My Life's",
-      "album": "R3R (Part 3)",
+      "album": "My Life's",
       "annee": "2026",
-      "date_album": "2026-11-03",
+      "date_album": "2025-06-20",
       "pochette": "assets/covers/r3r-part3.jpg",
       "mid": "001jjcEq2kVfUF",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001jjcEq2kVfUF.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=cSqvjFuFrso",
       "ecoute_label": "YouTube",
+      "duree": "3:08",
+      "duree_s": 188.16,
       "audit": "ok"
     },
     {
       "titre": "Fame Style",
-      "album": "R3R (Part 3)",
+      "album": "R3R",
       "annee": "2026",
-      "date_album": "2026-11-03",
+      "date_album": "2020-01-03",
       "pochette": "assets/covers/r3r-part3.jpg",
       "mid": "001F1Nrj4BYBEA",
       "mp3_url": "https://fame-server.thastevefame.workers.dev/mp3/001F1Nrj4BYBEA.mp3",
       "jouable": true,
       "ecoute_url": "https://www.youtube.com/watch?v=SWJDY-PB_FQ",
       "ecoute_label": "YouTube",
+      "duree": "2:22",
+      "duree_s": 142,
       "audit": "ok"
     },
     {
